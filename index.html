@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Uyen Ngo – A storyteller</title>
+<meta content="Personal writing and content portfolio of Uyen Ngo (Uyên Ngô), a marketing content specialist. A pale-blue home page with a huge animated “A storyteller” slogan and a swaying blue rose, an index of seven positions (performance, paid ads, video, long-form, storyteller, review, others) that each open as their own page. The Performance section has a 21-slide carousel (arrows, swipe, click to enlarge) of a university content strategy and 90-day content calendar deck. Also numbers and education. English and Vietnamese. Similar to an editorial personal-narrative site." name="claude:search"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--rose:url("assets/rose.webp");--blue:#0045a4;--bg:#EAF3FA;--fg:#000;--mute:#3f5068;--line:rgba(0,69,164,.28);
+ --gold:var(--blue);--display:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;--serif:var(--display);--sans:'Be Vietnam Pro',system-ui,sans-serif;--wm:.13;
+ padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#06101e;--fg:#EAF3FA;--mute:#9db4cf;--blue:#5E9BFF;--line:rgba(94,155,255,.32);--wm:.2}}
+:root[data-theme="dark"]{--bg:#06101e;--fg:#EAF3FA;--mute:#9db4cf;--blue:#5E9BFF;--line:rgba(94,155,255,.32);--wm:.2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+p{text-align:justify;hyphens:auto}[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.label,.kicker{font:500 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--blue);margin:0 0 22px;text-align:left}
+.hex-dot{display:inline-block;width:6px;height:6px;background:var(--blue);transform:rotate(45deg);flex:none}
+.dots{display:inline-flex;gap:3px;margin-left:6px}.dots i{width:4px;height:4px;border-radius:50%;background:currentColor;animation:blink 1.2s infinite both}
+.dots i:nth-child(2){animation-delay:.2s}.dots i:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,80%,100%{opacity:.15}40%{opacity:1}}
+.rose-mark,.rose,.wm{background:var(--rose) center/contain no-repeat}
+
+.bar{position:sticky;top:0;z-index:30;display:flex;background:var(--bg);border-bottom:1px solid var(--fg);padding-top:env(safe-area-inset-top,0px)}
+.cell{position:relative;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:14px 20px;border-right:1px solid var(--line);font-size:13px;line-height:1.35;min-width:0}
+.cell:last-child{border-right:0}.cell.fill{flex:1}
+a.cell:hover,.toc>button:hover{color:var(--blue)}
+.brand{flex-direction:row;align-items:center;gap:12px;font:700 17px var(--display);letter-spacing:-.01em}
+.rose-mark{width:18px;height:34px}
+.cell small{display:flex;align-items:center;color:var(--mute);font-size:12px}
+.toc>button{display:flex;align-items:center;gap:10px;font-weight:600;height:100%}
+.toc svg{width:11px;height:11px;transition:transform .25s}.toc [aria-expanded=true] svg{transform:rotate(180deg)}
+#tocPanel{position:absolute;left:-1px;top:100%;width:min(420px,92vw);background:var(--bg);border:1px solid var(--fg);padding:22px 26px 14px;max-height:78vh;overflow:auto}
+#tocPanel ul{list-style:none;margin:0;padding:0}#tocPanel>ul>li{padding:12px 0;border-top:1px solid var(--line)}#tocPanel>ul>li:first-child{border:0}
+#tocPanel>ul>li>a{font:600 21px var(--display);letter-spacing:-.01em;display:flex;gap:12px;align-items:baseline}
+#tocPanel i,.pos i{font:500 12px var(--sans);font-style:normal;color:var(--blue);min-width:22px}
+#tocPanel ul ul{display:flex;flex-wrap:wrap;gap:2px 16px;padding:4px 0 0 34px}#tocPanel ul ul a{font-size:13px;color:var(--mute)}
+#tocPanel a:hover{color:var(--blue)}
+.lang{flex-direction:row;align-items:center;gap:6px;font-weight:500}.lang button{opacity:.45;font-weight:600}.lang button[aria-pressed=true]{opacity:1;color:var(--blue)}
+
+.hero{position:relative;overflow:hidden;min-height:calc(100svh - 62px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:36px 24px 48px}
+.wm{position:absolute;width:min(90vw,820px);aspect-ratio:489/948;right:-12%;top:-10%;opacity:var(--wm);transform:rotate(18deg);animation:drift 26s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:rotate(10deg) translateY(30px)}}
+.hero>*{position:relative}.hero .wm{position:absolute}
+.hero .kicker{margin:0 0 6px;text-align:center}
+.rose{width:min(15vh,150px);height:min(34vh,310px);min-height:150px;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite;filter:drop-shadow(0 20px 22px rgba(0,69,164,.22))}
+@keyframes sway{0%,100%{transform:rotate(-3.5deg)}50%{transform:rotate(3.5deg) translateY(-8px)}}
+.slogan{font:700 clamp(46px,12.4vw,196px)/1 var(--display);letter-spacing:-.045em;margin:6px 0 22px;display:flex;flex-wrap:wrap;justify-content:center;gap:0 .22em}
+.slogan .w{display:inline-block;overflow:hidden;padding:.06em .02em .16em}.slogan .b{color:var(--blue)}
+.slogan .w span{display:inline-block;animation:rise 1s cubic-bezier(.2,.8,.1,1) calc(var(--i)*55ms) both,wave 6s ease-in-out calc(1.6s + var(--i)*140ms) infinite}
+@keyframes rise{from{transform:translateY(112%)}to{transform:none}}
+@keyframes wave{0%,100%{transform:none}50%{transform:translateY(-.045em)}}
+.lede{max-width:560px;margin:0 auto;color:var(--mute);font-size:16px;text-align:center;text-align-last:center}
+.marquee{background:var(--blue);color:#fff;overflow:hidden;white-space:nowrap;padding:15px 0;font:500 14px var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.track{display:inline-block;animation:slide 34s linear infinite}.track span{margin:0 26px}.track span:nth-child(even){opacity:.6}
+@keyframes slide{to{transform:translateX(-50%)}}
+.home-grid{display:grid;grid-template-columns:5fr 4fr 3fr;gap:0;padding-top:72px;padding-bottom:110px}
+.col{padding:0 36px;border-left:1px solid var(--line)}.col:first-child{padding-left:0;border:0}
+.pos{list-style:none;margin:0;padding:0}.pos>li{padding:18px 0;border-top:1px solid var(--line)}
+.pos>li>a{display:flex;gap:14px;align-items:baseline;font:700 clamp(26px,3.3vw,42px)/1.1 var(--display);letter-spacing:-.025em;transition:color .2s,padding .3s}
+.pos>li>a:hover{color:var(--blue);padding-left:8px}
+.pos ul{list-style:none;margin:8px 0 0 36px;padding:0;display:flex;flex-wrap:wrap;gap:0 18px}.pos ul a{font-size:14px;color:var(--mute)}.pos ul a:hover{color:var(--blue)}
+.stats{list-style:none;margin:0;padding:0}.stats li{padding:6px 0 18px}
+.stats b{display:block;font:800 clamp(64px,8vw,112px)/.95 var(--display);letter-spacing:-.05em;color:var(--blue)}
+.stats span{font-size:14px;color:var(--fg)}
+.tbc{margin:10px 0 0;display:flex;align-items:center;color:var(--mute);font-size:14px}
+.uni{font:700 26px/1.2 var(--display);letter-spacing:-.02em;margin:0 0 10px;text-align:left}.edu p:not(.uni){margin:0;color:var(--mute);text-align:left}
+
+.page .wrap{padding-top:44px;padding-bottom:110px}
+.back{font-size:13px;color:var(--mute)}.back:hover{color:var(--blue)}
+.page .kicker{margin:46px 0 14px}.page h1{font:800 clamp(44px,8vw,120px)/.98 var(--display);letter-spacing:-.045em;margin:0 0 26px}
+.jump{display:flex;flex-wrap:wrap;gap:8px 26px;margin:0 0 72px;padding-bottom:26px;border-bottom:1px solid var(--fg)}.jump a{font-weight:500;font-size:14px}.jump a:hover{color:var(--blue)}
+.sub{margin-bottom:84px;scroll-margin-top:92px}
+.sub>h2{font:700 clamp(26px,3vw,38px)/1.1 var(--display);letter-spacing:-.025em;margin:0 0 32px;display:flex;gap:12px}.plus{color:var(--blue);font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:56px 40px;align-items:start}
+.cards .card.ad-group,.cards .card.list-card{grid-column:1/-1}
+.coming-soon{border:1px solid var(--line);padding:30px 28px;display:flex;align-items:center;gap:16px;color:var(--mute);border-radius:0}.coming-soon strong{font-weight:500;color:var(--fg);font-size:15px}
+.next{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;border-top:1px solid var(--fg);padding-top:26px;margin-top:40px}
+.next span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}.next b{font:700 clamp(24px,3vw,38px) var(--display);letter-spacing:-.025em}.next:hover b{color:var(--blue)}
+.card h3{font-family:var(--display);letter-spacing:-.02em}
+
+.card{background:none;border:0;border-top:1px solid var(--blue);padding:20px 0 8px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card .tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:500}
+.card h3{font-weight:700;font-size:25px;margin:0;line-height:1.18}
+.card h3 .client-sub{display:block;font:400 13px var(--sans);letter-spacing:0;color:var(--mute);margin-top:6px}
+.card p{font-size:14px;color:var(--mute);margin:0;text-align:left}
+.card .go{font-size:13px;display:inline-flex;align-items:center;gap:8px;margin-top:6px;padding-bottom:3px;border-bottom:1px solid var(--fg);align-self:flex-start;transition:color .2s,border-color .2s}
+.card .go:hover{color:var(--blue);border-color:var(--blue)}.card .go svg{width:10px;height:10px}
+.list-card p.intro{margin:0 0 4px}
+ul.link-list{list-style:none;margin:6px 0 0;padding:0 8px 0 0;display:flex;flex-direction:column;max-height:300px;overflow-y:auto}
+ul.link-list li{border-top:1px solid var(--line)}ul.link-list li:first-child{border-top:0}
+ul.link-list li a{display:flex;align-items:baseline;gap:10px;padding:12px 2px;font-size:14px;line-height:1.5;transition:color .2s}
+ul.link-list li a:hover{color:var(--blue)}ul.link-list li a svg{width:10px;height:10px;flex:none;margin-top:4px;opacity:0;transition:opacity .2s}ul.link-list li a:hover svg{opacity:1}
+.ad-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;align-items:start;margin-top:10px}
+.ad-gallery .ad-shot:nth-child(1){grid-column:1;grid-row:1}.ad-gallery .ad-shot:nth-child(2){grid-column:1;grid-row:2}
+.ad-gallery .ad-shot:nth-child(3){grid-column:2;grid-row:1/span 2;align-self:center}
+.ad-shot,.thumb{margin:0;min-width:0}.ad-shot figcaption,.thumb .lbl{display:block;font-size:12px;letter-spacing:.06em;color:var(--mute);margin-bottom:8px}
+.ad-shot button,.thumb button{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;overflow:hidden;cursor:zoom-in;transition:border-color .2s}
+.ad-shot button:hover,.thumb button:hover{border-color:var(--blue)}.ad-shot img,.thumb img{width:100%;height:auto}
+.thumb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;margin:6px 0 4px}.thumb.wide{grid-column:1/-1}
+.thumb.crop img{aspect-ratio:1/1;object-fit:cover;object-position:top}
+dialog.lightbox{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:94vh;overflow:visible}
+dialog.lightbox::backdrop{background:rgba(0,10,30,.88)}dialog.lightbox img{max-width:100%;max-height:92vh;margin:0 auto;background:#fff;cursor:zoom-out}
+
+footer{position:relative;overflow:hidden;background:#000;color:#fff;text-align:center;padding:130px 0 50px}
+footer .wm{right:auto;left:-14%;top:-30%;width:min(70vw,560px);opacity:.3}
+footer .wrap{position:relative}
+footer h2{font:700 clamp(34px,5.6vw,76px)/1.04 var(--display);letter-spacing:-.04em;max-width:820px;margin:0 auto 40px}
+.say-hello{display:inline-flex;align-items:center;gap:12px;background:#fff;color:#0045a4;font-weight:600;padding:16px 34px;transition:background .2s,color .2s}.say-hello:hover{background:#0045a4;color:#fff}
+.say-hello svg{width:12px;height:12px}
+.footer-contact{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:52px;font-size:13px;opacity:.75}.footer-contact a:hover{opacity:.7}
+.copyright{margin:54px 0 0;font-size:12px;opacity:.5;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+@media (max-width:980px){
+ .bar{flex-wrap:wrap}.cell{flex:1 1 33%;border-bottom:1px solid var(--line)}.brand,.toc{flex:1 1 40%}.lang{flex:0 0 auto}
+ .home-grid{grid-template-columns:1fr;padding-top:56px}.col{padding:44px 0 0;border:0;margin-top:44px;border-top:1px solid var(--fg)}.col:first-child{padding-top:0;margin-top:0;border:0}
+ .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+ .ad-gallery{grid-template-columns:1fr}.ad-gallery .ad-shot:nth-child(n){grid-column:1;grid-row:auto;align-self:start}
+}
+@media (max-width:560px){.wrap{padding:0 22px}.stats{grid-template-columns:1fr}.cell{flex:1 1 50%;padding:12px 16px}.hero{padding-top:24px}}
+.deck{outline-offset:6px}.deck-view{transition:height .45s cubic-bezier(.2,.8,.1,1);overflow:hidden;border:1px solid var(--line);background:#fff}.deck-track{display:flex;align-items:flex-start;transition:transform .5s cubic-bezier(.2,.8,.1,1)}.deck-slide{flex:0 0 100%;margin:0;min-width:0;display:flex;justify-content:center;background:#fff}.deck-slide button{display:block;max-width:100%;line-height:0;cursor:zoom-in}.deck-slide img{display:block;width:auto;height:auto;max-width:100%;max-height:78vh}.deck-slide .ph{width:100%;height:100%;display:grid;place-items:center;font:800 clamp(48px,10vw,120px) var(--display);color:var(--blue);background:var(--bg)}.deck-ctl{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:18px}.deck-btn{width:46px;height:46px;border:1px solid var(--fg);font-size:20px;line-height:1;transition:background .2s,color .2s,border-color .2s}.deck-btn:hover:not(:disabled){background:var(--blue);border-color:var(--blue);color:#fff}.deck-btn:disabled{opacity:.3;cursor:default}.deck-count{font-size:14px;color:var(--mute);min-width:64px;text-align:center}.deck-count b{color:var(--blue);font-weight:600}
+@media (prefers-reduced-motion:reduce){.deck-track,.deck-view{transition:none}}
+
+#deck{max-width:420px}.deck-slide img,dialog.lightbox.cfd img{filter:blur(1.1px);opacity:.9}.deck-view{position:relative}dialog.lightbox.cfd{overflow:hidden}.deck-view::after,dialog.lightbox.cfd::after{content:"Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · Confidential · ";position:absolute;inset:-50%;transform:rotate(-24deg);pointer-events:none;text-align:center;font:700 15px/3.2 var(--display);letter-spacing:.14em;text-transform:uppercase;color:rgba(0,32,96,.2);overflow:hidden}html[lang=vi] .deck-view::after,html[lang=vi] dialog.lightbox.cfd::after{content:"Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · Thông tin bảo mật · "}</style><style>
+.lede{max-width:680px}.sublede{margin:-8px 0 36px;color:var(--mute);text-align:left}.subnote{max-width:720px;margin:-12px 0 26px;color:var(--mute);font-size:14px;text-align:left}
+.pvgrid{display:flex;flex-wrap:wrap;gap:30px 26px;align-items:flex-start}
+.pv{flex:0 0 232px;display:flex;flex-direction:column;gap:10px;min-width:0}.pv.tall{flex-basis:190px}.pvgrid.sm .pv{flex:0 0 calc(50% - 13px)}
+.pv-img{display:block;aspect-ratio:1/1;overflow:hidden;border:1px solid var(--line);background:#dfe9f4}.pv.tall .pv-img{aspect-ratio:auto}
+.pv-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}.pv.tall .pv-img img{height:auto}.pv:hover .pv-img img{transform:scale(1.03)}
+.pv-img.ph{display:grid;place-items:center;font:700 15px var(--display);color:var(--blue)}
+.pv-cap{display:flex;flex-direction:column;gap:4px;line-height:1.35}.pv-cap b{font:700 15px/1.25 var(--display);letter-spacing:-.01em}
+.pv-cap em{font-style:normal;font-size:12.5px;color:var(--blue);border-bottom:1px solid var(--blue);align-self:flex-start;padding-bottom:1px}
+.pv-role{color:var(--mute);font-size:12.5px;line-height:1.45;text-align:left}.pv-more{opacity:.85}
+.dots.big{margin:0;gap:10px}.dots.big i{width:10px;height:10px}
+.conf{display:flex;gap:18px;align-items:flex-start;border:1px solid var(--line);padding:26px}.conf svg{width:30px;height:30px;flex:none;color:var(--blue)}
+.conf b{font:700 19px/1.25 var(--display);letter-spacing:-.01em}.conf p{margin:8px 0 14px;color:var(--mute);font-size:14px;text-align:left}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips i{font-style:normal;font-size:12.5px;border:1px solid var(--blue);color:var(--blue);padding:3px 12px}
+.ytgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:36px 28px}.yt{margin:0;display:flex;flex-direction:column;gap:12px;min-width:0}
+.yt-btn,.yt iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.yt-btn{position:relative;background:linear-gradient(135deg,var(--blue),#000);cursor:pointer;overflow:hidden}
+.yt-btn.ph{display:grid;place-items:center;background:none;border:1px dashed var(--line);color:var(--blue);cursor:default}
+.yt-play{position:absolute;inset:0;margin:auto;width:62px;height:62px;border-radius:50%;background:#fff;transition:transform .25s}.yt-btn:hover .yt-play{transform:scale(1.1)}
+.yt-play::after{content:"";position:absolute;left:25px;top:19px;border:12px solid transparent;border-left:19px solid #0045a4;border-right:0}
+.yt figcaption{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}.yt figcaption b{font:700 16px var(--display);color:var(--fg)}
+.yt figcaption a{color:var(--blue);align-self:flex-start;border-bottom:1px solid var(--blue)}
+.app-bar{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:28px;padding-bottom:16px}.app-tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.app-frame{display:block;width:100%;height:calc(100svh - 118px);min-height:560px;border:0;border-top:1px solid var(--fg);background:#fff}
+@media(max-width:560px){.pv,.pv.tall{flex:1 1 calc(50% - 13px)}.pv.tall{flex-basis:calc(50% - 13px)}}
+</style></head><body>
+<header class="bar"><div class="bar-main"><a class="cell brand" href="#"><i aria-hidden="true" class="rose-mark"></i><span data-i="name">Uyen Ngo</span></a><div class="cell toc"><button aria-controls="tocPanel" aria-expanded="false" id="tocBtn"><span data-i="toc">Contents</span><svg fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 12 12"><path d="M2 4l4 4 4-4"></path></svg></button>
+<nav aria-label="Contents" hidden="" id="tocPanel"><ul><li><a href="#storyteller"><i>I</i>Storyteller</a><ul><li><a data-sub="projects" href="#storyteller">Projects</a></li><li><a data-sub="blog" href="#storyteller">Personal Blog</a></li></ul></li><li><a href="#performance"><i>II</i>Performance Content</a><ul><li><a data-sub="strategy" href="#performance">Strategy</a></li><li><a data-sub="execution" href="#performance">Execution &amp; Management</a></li><li><a data-sub="optimization" href="#performance">Optimization</a></li></ul></li><li><a href="#paid-ads"><i>III</i>Paid Ads Plan &amp; Content</a><ul><li><a data-sub="meta" href="#paid-ads">Meta Ads</a></li><li><a data-sub="google" href="#paid-ads">Google Ads</a></li><li><a data-sub="linkedin" href="#paid-ads">LinkedIn Ads</a></li><li><a data-sub="mock" href="#paid-ads">Ads Campaign (Mock Projects)</a></li></ul></li><li><a href="#video"><i>IV</i>Video Content &amp; Visual Content</a><ul><li><a data-sub="long-videos" href="#video">Long-form videos</a></li><li><a data-sub="short-videos" href="#video">Short-form videos</a></li></ul></li><li><a href="#long-form"><i>V</i>Long-form Content</a><ul><li><a data-sub="seo" href="#long-form">SEO</a></li><li><a data-sub="pr" href="#long-form">PR</a></li><li><a data-sub="b2b" href="#long-form">B2B</a></li></ul></li><li><a href="#review"><i>VI</i>Review Content</a><ul><li><a data-sub="tobe" href="#review">To be</a></li></ul></li><li><a href="#others"><i>VII</i><span data-i="others">Others</span></a><ul><li><a data-sub="visual" href="#others">Visual Projects</a></li></ul></li></ul></nav></div><a class="cell" href="#library"><span data-i="lib">Document library</span><small class="it"><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></small></a><a class="cell" href="#merchandise"><span class="nm"><span data-i="merch">Merchandise</span><b class="cartn" hidden=""></b></span><small class="it"><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></small></a><div class="cell fill"><span data-i="blog">Personal blog</span><small class="it"><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></small></div><div class="cell fill"><span data-i="acct">Personal account</span><small class="it"><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></small></div><div class="cell lang"><button aria-pressed="true" data-lang="en">EN</button><span aria-hidden="true">/</span><button aria-pressed="false" data-lang="vi">VI</button></div></div><div class="bar-contact"><a class="cell" href="tel:+84898241378">+84 898 241 378</a><a class="cell" href="mailto:ngothuuyen073@gmail.com">ngothuuyen073@gmail.com</a><a class="cell" href="https://www.linkedin.com/in/uyen-ngo-thi-thu/" rel="noopener" target="_blank">LinkedIn</a></div></header>
+<main>
+<section class="page" id="p-home">
+<div class="hero"><div aria-hidden="true" class="wm"></div>
+<p class="kicker">My career narratives</p><div aria-hidden="true" class="rose"></div>
+<h1 aria-label="A storyteller" class="slogan"><span class="w">A</span><span class="w b">storyteller</span></h1>
+<button class="cue" data-scroll="story" type="button"><span data-i="cue">Scroll for my story</span> <span aria-hidden="true" class="dn">↓</span></button><p class="lede" data-i="lede" hidden="">Content marketing professional with 5+ years of experience planning and delivering integrated marketing campaigns, and writing and managing content across all marketing platforms. Skilled in lead management, creative and strategic content creation, and content performance analysis.</p></div>
+<div aria-hidden="true" class="marquee"><div class="track"><span>My career narratives</span><span>A storyteller</span><span>Paid Ads</span><span>Video</span><span>Long-form</span><span>Storyteller</span><span>Review</span><span>My career narratives</span><span>A storyteller</span><span>Paid Ads</span><span>Video</span><span>Long-form</span><span>Storyteller</span><span>Review</span></div></div>
+<style>.cue{margin-top:10px;font:500 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}.dn{display:inline-block;animation:bob 1.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(6px)}}
+.story{padding:130px 0 90px}.story-in{max-width:900px}
+.st{margin:0 0 70px;font:500 clamp(22px,2.7vw,34px)/1.5 var(--display);letter-spacing:-.015em;text-align:left;hyphens:manual;opacity:0;transform:translateY(26px);filter:blur(8px);transition:opacity 1.1s,transform 1.1s cubic-bezier(.2,.8,.1,1),filter 1.1s}.st.in{opacity:1;transform:none;filter:none}
+.st1{font:800 clamp(52px,10vw,132px)/1 var(--display);letter-spacing:-.045em}.st1 span{background:linear-gradient(100deg,var(--fg) 35%,var(--blue) 50%,var(--fg) 65%) 100%/260% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}@keyframes shine{to{background-position:0}}
+.rose-i{width:1.5em;height:1.7em;vertical-align:-.35em;margin:0 .08em;overflow:visible;transform-origin:50% 100%;animation:sway 7s ease-in-out infinite}
+.pt{transform:translate(32px,28px) rotate(var(--b)) scale(calc(var(--s)*.34),calc(var(--s)*.64));transition:transform 1.8s cubic-bezier(.2,.9,.2,1) var(--d);stroke:var(--bg);stroke-width:.7}.st.in .pt{transform:translate(32px,28px) rotate(var(--r)) scale(var(--s))}
+.p1{fill:var(--blue)}.p2{fill:#3b7be0}.p3{fill:#8dbcf5}.stem{stroke:#0c3a7c;stroke-width:2.2;fill:none;stroke-dasharray:50;stroke-dashoffset:50;transition:stroke-dashoffset 1.4s .3s}.st.in .stem{stroke-dashoffset:0}
+.lf{fill:#0c3a7c;transform:scale(0);transition:transform 1s 1.1s}.st.in .lf{transform:scale(1)}
+.match{display:inline-block;width:1.45em;height:1.9em;vertical-align:-.45em;margin-left:.2em;overflow:visible}.mh{fill:#1c4fa8;transition:fill .4s 2s}.st.in .mh{fill:#4b8dff}
+.flame{transform-origin:46px 42px;transform:scale(0)}.st.in .flame{animation:ignite .7s 2.3s cubic-bezier(.2,1.4,.3,1) forwards,flick 1.1s 3s ease-in-out infinite}
+.glow{opacity:0;transition:opacity 1.2s 2.4s}.st.in .glow{opacity:1}.spark{opacity:0;fill:#9cc8ff}.st.in .spark{animation:sp .5s 2s both}
+@keyframes ignite{to{transform:scale(1)}}@keyframes flick{0%,100%{transform:scale(1)}30%{transform:scale(.94,1.07) rotate(-3deg)}60%{transform:scale(1.05,.95) rotate(2deg)}}@keyframes sp{0%{opacity:0;transform:none}30%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y))}}
+.end{opacity:.14;margin-bottom:0;transform:none;filter:none;transition:opacity 1.6s}.st4.in~.end{opacity:1;transition-delay:2.8s}
+@media (prefers-reduced-motion:reduce){.st,.end{opacity:1!important;transform:none!important;filter:none!important}.pt{transform:translate(32px,28px) rotate(var(--r)) scale(var(--s))}.stem{stroke-dashoffset:0}.lf,.flame{transform:scale(1)}.glow{opacity:1}}</style>
+<style>.cell{font-size:14.5px;padding:16px 22px}.brand{font-size:19px}.cell small{font-size:13px}.toc>button,.lang{font-size:14.5px}#tocPanel ul ul a{font-size:14.5px}
+@media(max-width:1180px){.bar{flex-wrap:wrap}.cell{flex:1 1 28%;border-bottom:1px solid var(--line)}.brand,.toc{flex:1 1 40%}.lang{flex:0 0 auto}}
+.slogan .w{padding:.3em .03em .16em;margin-top:-.24em}html[lang=vi] .slogan{font-size:clamp(42px,10.4vw,170px)}
+.story{padding:110px 0 80px}.story-in{max-width:780px}.st{font-size:clamp(18px,2vw,26px);line-height:1.6;margin-bottom:54px}.st1{font-size:clamp(40px,6.6vw,88px)}
+.rose-i{width:1.9em;height:2.1em;vertical-align:-.5em}.match{width:1.7em;height:2.2em}
+.rp{transform:translate(32px,27px) translate(calc(var(--x)*.1),calc(var(--y)*.1)) rotate(-50deg) scale(var(--k));transition:transform 1.9s cubic-bezier(.2,.9,.2,1) var(--d);stroke:rgba(255,255,255,.3);stroke-width:.6}
+.st.in .rp{transform:translate(32px,27px) translate(var(--x),var(--y)) rotate(0) scale(1)}
+.sw{transform:translate(32px,27px);fill:none;stroke:#d8e9ff;stroke-width:1;stroke-linecap:round;opacity:0;transition:opacity .8s 1.5s}.st.in .sw{opacity:.9}
+.flame path:first-child{fill:#1f6bff}.flame path:last-child{fill:#cfe4ff}#gl stop{stop-color:#3b82f6}.spark{fill:#9cc8ff}
+@media (prefers-reduced-motion:reduce){.rp{transform:translate(32px,27px) translate(var(--x),var(--y))}.sw{opacity:.9}}</style>
+<section aria-label="Introduction" class="story" id="story"><div class="wrap story-in">
+<p class="st st1"><span data-i="st1">Heyyy there!</span></p>
+<p class="st st2"><span data-i="s2p">I’m </span><span data-i="name">Uyen Ngo</span><svg aria-hidden="true" class="rose-i" viewbox="0 0 64 72"><defs><path d="M0 0C-9 -6 -11 -19 0 -23C11 -19 9 -6 0 0Z" id="pet"></path></defs><path class="stem" d="M32 28V70"></path><path class="lf" d="M32 57C22 56 17 50 15 44C25 45 31 50 32 57Z" style="transform-origin:32px 57px"></path><path class="lf" d="M32 64C42 63 47 57 49 51C39 52 33 57 32 64Z" style="transform-origin:32px 64px"></path><g class="petals"></g></svg><span data-i="s2b">, and I love the color blueee.</span></p>
+<p class="st st3" data-i="st3">I studied Marketing Communications. For more than 5 years now, I’ve studied and worked fluently in two languages, Vietnamese and English, and I’m currently learning Chinese too.</p>
+<p class="st st4"><span data-i="st4">Working as a Marketing Specialist (creative-based) has given me truly wonderful experiences, and…</span><svg aria-hidden="true" class="match" viewbox="0 0 92 120"><defs><radialgradient id="gl"><stop offset="0" stop-color="#3b82f6" stop-opacity=".6"></stop><stop offset="1" stop-color="#3b82f6" stop-opacity="0"></stop></radialgradient></defs><g transform="rotate(-14 46 80)"><circle class="glow" cx="46" cy="26" fill="url(#gl)" r="54"></circle><rect fill="#a9c4ec" height="62" rx="2" width="6" x="43" y="52"></rect><ellipse class="mh" cx="46" cy="50" rx="8.5" ry="11"></ellipse><g class="flame"><path d="M46 42C32 30 40 14 46 0C52 14 60 30 46 42Z" fill="#1f6bff"></path><path d="M46 40C40 32 43 24 46 17C49 24 52 32 46 40Z" fill="#cfe4ff"></path></g><circle class="spark" cx="46" cy="46" r="1.7" style="--x:-14px;--y:-16px"></circle><circle class="spark" cx="46" cy="46" r="1.7" style="--x:16px;--y:-12px"></circle><circle class="spark" cx="46" cy="46" r="1.7" style="--x:2px;--y:-24px"></circle></g></svg><span class="after"><span data-i="st4b">it could be even more wonderful if, </span><mark class="today" data-i="today">TODAY</mark><span data-i="st4c"> we get to walk this road together</span></span></p>
+<p class="end"><span data-i="st5">Come along with me…</span> <span aria-hidden="true" class="dn">↓</span></p>
+</div></section>
+<div class="wrap home-grid">
+<div class="col"><h2 class="label" data-i="positions">What do I do?</h2><ol class="pos" style="list-style:none;margin:0;padding:0"><li><a href="#storyteller"><i>I</i>Storyteller</a><div class="fx tell"><p><span data-i="t1a">Telling your brand’s story, </span><span class="rep" data-i="t1b">again and again, all the way through</span><span data-i="t1c"> in </span><mark class="dir" data-i="t1d">DIRECT LANGUAGE</mark><span data-i="t1e"> and </span><mark class="fig" data-i="t1f">FIGURATIVE LANGUAGE</mark>.</p>
+<p class="kara" data-i="t2">I create creative work that I can retell in full detail: what I did, how I made it, and what it means.</p></div><ul><li><a data-sub="projects" href="#storyteller">+ Projects</a></li><li><a data-sub="blog" href="#storyteller">+ Personal Blog</a></li></ul></li><li><a href="#performance"><i>II</i>Performance Content</a><ul><li><a data-sub="strategy" href="#performance">+ Strategy</a></li><li><a data-sub="execution" href="#performance">+ Execution &amp; Management</a></li><li><a data-sub="optimization" href="#performance">+ Optimization</a></li></ul></li><li><a href="#paid-ads"><i>III</i>Paid Ads Plan &amp; Content</a><ul><li><a data-sub="meta" href="#paid-ads">+ Meta Ads</a></li><li><a data-sub="google" href="#paid-ads">+ Google Ads</a></li><li><a data-sub="linkedin" href="#paid-ads">+ LinkedIn Ads</a></li><li><a data-sub="mock" href="#paid-ads">+ Ads Campaign (Mock Projects)</a></li></ul></li><li><a href="#video"><i>IV</i>Video Content &amp; Visual Content</a><ul><li><a data-sub="long-videos" href="#video">+ Long-form videos</a></li><li><a data-sub="short-videos" href="#video">+ Short-form videos</a></li></ul></li><li><a href="#long-form"><i>V</i>Long-form Content</a><ul><li><a data-sub="seo" href="#long-form">+ SEO</a></li><li><a data-sub="pr" href="#long-form">+ PR</a></li><li><a data-sub="b2b" href="#long-form">+ B2B</a></li></ul></li><li><a href="#review"><i>VI</i>Review Content</a><ul><li><a data-sub="tobe" href="#review">+ To be</a></li></ul></li><li><a href="#others"><i>VII</i><span data-i="others">Others</span></a><ul><li><a data-sub="visual" href="#others">+ Visual Projects</a></li></ul></li></ol></div>
+<div class="col"><h2 class="label" data-i="numbers">Milestones and numbers</h2><ul class="stats">
+<li><b>04</b><span data-i="s1">Education/Edtech Brands</span></li><li><b>03</b><span data-i="s2">Hospitality &amp; F&amp;B Brands</span></li><li><b>02</b><span data-i="s3">Fashion &amp; Jewelry</span></li></ul>
+<p class="tbc"><span data-i="tbc">To be continued</span><span class="dots"><i></i><i></i><i></i></span></p></div>
+<div class="col edu"><h2 class="label" data-i="edu">Education</h2><p class="uni" data-i="uni">University of Economics – The University of Danang</p><p data-i="major">Marketing Communications</p></div>
+</div><section aria-label="Contact" class="cta fx"><div class="wrap">
+<p class="cta1" data-i="c1">Everyone needs a story.</p><p class="cta1" data-i="c2">Every brand needs a story.</p>
+<p class="cta2"><span data-i="c3">Tell your story, again and again, all the way through. Let’s talk</span> <span aria-hidden="true" class="dn">↓</span></p>
+<div class="cta-grid">
+<a class="ct" href="https://www.linkedin.com/in/uyen-ngo-thi-thu/" rel="noopener" target="_blank"><span data-i="m1">Message me on LinkedIn</span><i>↗</i></a>
+<a class="ct" href="https://zalo.me/0898241378" rel="noopener" target="_blank"><span data-i="m2">Message me on Zalo</span><i>↗</i></a>
+<a class="ct" href="mailto:ngothuuyen073@gmail.com"><span data-i="m3">Message me by email</span><i>↗</i></a>
+<a class="ct" href="https://wa.me/84775685266" rel="noopener" target="_blank"><span data-i="m4">Message me on WhatsApp</span><small>(+84 775685266)</small><i>↗</i></a>
+</div></div></section>
+</section>
+<style>@media(min-width:1000px){#p-performance .wrap{display:grid;grid-template-columns:minmax(0,660px) minmax(0,1fr);column-gap:44px}#p-performance .wrap>*{grid-column:1/-1}#p-performance .wrap>.back{justify-self:start}#p-performance #s-strategy{grid-column:1;grid-row:span 2}#p-performance #s-execution,#p-performance #s-optimization{grid-column:2}}
+.deck{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:12px 10px;align-items:center}.deck .deck-view{grid-column:2;grid-row:1}.deck .deck-ctl{display:contents}.deck [data-dir="-1"]{grid-column:1;grid-row:1}.deck [data-dir="1"]{grid-column:3;grid-row:1}.deck .deck-count{grid-column:2;grid-row:2}.deck .deck-btn{width:44px;height:44px}
+@media(max-width:560px){.deck{grid-template-columns:34px minmax(0,1fr) 34px;column-gap:4px}.deck .deck-btn{width:34px;height:34px}}</style><section class="page" hidden="" id="p-performance"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">II · My career narratives</p><h1>Performance Content</h1><p class="jump"><a data-sub="strategy" href="#performance">+ Strategy</a><a data-sub="execution" href="#performance">+ Execution &amp; Management</a><a data-sub="optimization" href="#performance">+ Optimization</a></p><section class="sub" id="s-strategy"><h2><span class="plus">+</span>Strategy</h2><div aria-label="Strategy slides" aria-roledescription="carousel" class="deck" id="deck" role="region" tabindex="0"><div class="deck-view"><div class="deck-track"><figure aria-label="Slide 1 of 21" class="deck-slide"><button aria-label="Enlarge slide 1" type="button"><img loading="lazy" decoding="async" alt="Strategy overview" height="1620" src="assets/img-02.webp" width="1620"/></button></figure><figure aria-label="Slide 2 of 21" class="deck-slide"><button aria-label="Enlarge slide 2" type="button"><img loading="lazy" decoding="async" alt="Demographics: age and location" height="1620" src="assets/img-03.webp" width="1620"/></button></figure><figure aria-label="Slide 3 of 21" class="deck-slide"><button aria-label="Enlarge slide 3" type="button"><img loading="lazy" decoding="async" alt="Demographics: occupation and status" height="1620" src="assets/img-04.webp" width="1620"/></button></figure><figure aria-label="Slide 4 of 21" class="deck-slide"><button aria-label="Enlarge slide 4" type="button"><img loading="lazy" decoding="async" alt="Interests: academics and careers" height="1620" src="assets/img-05.webp" width="1620"/></button></figure><figure aria-label="Slide 5 of 21" class="deck-slide"><button aria-label="Enlarge slide 5" type="button"><img loading="lazy" decoding="async" alt="Interests: development and parents" height="1620" src="assets/img-06.webp" width="1620"/></button></figure><figure aria-label="Slide 6 of 21" class="deck-slide"><button aria-label="Enlarge slide 6" type="button"><img loading="lazy" decoding="async" alt="Lifestyle and personal interests" height="1620" src="assets/img-07.webp" width="1620"/></button></figure><figure aria-label="Slide 7 of 21" class="deck-slide"><button aria-label="Enlarge slide 7" type="button"><img loading="lazy" decoding="async" alt="Behaviors: information and digital" height="1620" src="assets/img-08.webp" width="1620"/></button></figure><figure aria-label="Slide 8 of 21" class="deck-slide"><button aria-label="Enlarge slide 8" type="button"><img loading="lazy" decoding="async" alt="Behaviors: offline and decisions" height="1620" src="assets/img-09.webp" width="1620"/></button></figure><figure aria-label="Slide 9 of 21" class="deck-slide"><button aria-label="Enlarge slide 9" type="button"><img loading="lazy" decoding="async" alt="Needs and insights: students" height="1620" src="assets/img-10.webp" width="1620"/></button></figure><figure aria-label="Slide 10 of 21" class="deck-slide"><button aria-label="Enlarge slide 10" type="button"><img loading="lazy" decoding="async" alt="Needs and insights: parents" height="1620" src="assets/img-11.webp" width="1620"/></button></figure><figure aria-label="Slide 11 of 21" class="deck-slide"><button aria-label="Enlarge slide 11" type="button"><img loading="lazy" decoding="async" alt="Key strategic insights" height="1620" src="assets/img-12.webp" width="1620"/></button></figure><figure aria-label="Slide 12 of 21" class="deck-slide"><button aria-label="Enlarge slide 12" type="button"><img loading="lazy" decoding="async" alt="Audience segmentation 01–02" height="1620" src="assets/img-13.webp" width="1620"/></button></figure><figure aria-label="Slide 13 of 21" class="deck-slide"><button aria-label="Enlarge slide 13" type="button"><img loading="lazy" decoding="async" alt="Audience segmentation 03–05" height="1620" src="assets/img-14.webp" width="1620"/></button></figure><figure aria-label="Slide 14 of 21" class="deck-slide"><button aria-label="Enlarge slide 14" type="button"><img loading="lazy" decoding="async" alt="AUV’s positioning" height="1620" src="assets/img-15.webp" width="1620"/></button></figure><figure aria-label="Slide 15 of 21" class="deck-slide"><button aria-label="Enlarge slide 15" type="button"><img loading="lazy" decoding="async" alt="Insights and big idea" height="1620" src="assets/img-16.webp" width="1620"/></button></figure><figure aria-label="Slide 16 of 21" class="deck-slide"><button aria-label="Enlarge slide 16" type="button"><img loading="lazy" decoding="async" alt="Objectives and KPIs" height="1620" src="assets/img-17.webp" width="1620"/></button></figure><figure aria-label="Slide 17 of 21" class="deck-slide"><button aria-label="Enlarge slide 17" type="button"><img loading="lazy" decoding="async" alt="Communication objectives" height="1620" src="assets/img-18.webp" width="1620"/></button></figure><figure aria-label="Slide 18 of 21" class="deck-slide"><button aria-label="Enlarge slide 18" type="button"><img loading="lazy" decoding="async" alt="Content pillars 1–3" height="1620" src="assets/img-19.webp" width="1620"/></button></figure><figure aria-label="Slide 19 of 21" class="deck-slide"><button aria-label="Enlarge slide 19" type="button"><img loading="lazy" decoding="async" alt="Content pillars 4–6" height="1620" src="assets/img-20.webp" width="1620"/></button></figure><figure aria-label="Slide 20 of 21" class="deck-slide"><button aria-label="Enlarge slide 20" type="button"><img loading="lazy" decoding="async" alt="90-day content calendar" height="1620" src="assets/img-21.webp" width="1620"/></button></figure><figure aria-label="Slide 21 of 21" class="deck-slide"><button aria-label="Enlarge slide 21" type="button"><img loading="lazy" decoding="async" alt="Posting frequency and optimization" height="1620" src="assets/img-22.webp" width="1620"/></button></figure></div></div><div class="deck-ctl"><button aria-label="Previous slide" class="deck-btn" data-dir="-1" type="button">←</button><span class="deck-count"><b>1</b> / 21</span><button aria-label="Next slide" class="deck-btn" data-dir="1" type="button">→</button></div></div></section><section class="sub" id="s-execution"><h2><span class="plus">+</span>Execution &amp; Management</h2><div class="pvgrid sm"><a class="pv" href="https://www.facebook.com/share/p/1AKJaSqPTu/" rel="noopener" target="_blank"><span class="pv-img"><img alt="International school representatives presenting to parents" loading="lazy" src="assets/img-23.webp"/></span><span class="pv-cap"><b data-i="e1">Exchanges with international school representatives</b><em data-i="vfb">View on Facebook ↗</em></span></a><a class="pv" href="https://www.facebook.com/share/v/1FyhL86rYL/" rel="noopener" target="_blank"><span class="pv-img"><img alt="APU logo on a blue background" loading="lazy" src="assets/img-24.webp"/></span><span class="pv-cap"><b data-i="e2">Parent testimonial</b><em data-i="vfb">View on Facebook ↗</em></span></a><a class="pv" href="https://www.facebook.com/share/p/1Np9RkLPrw/" rel="noopener" target="_blank"><span class="pv-img"><img alt="School sports facilities and events" loading="lazy" src="assets/img-25.webp"/></span><span class="pv-cap"><b data-i="e3">Facilities</b><em data-i="vfb">View on Facebook ↗</em></span></a><div class="pv pv-more"><span class="pv-img ph"><span class="dots big"><i></i><i></i><i></i></span></span><span class="pv-cap"><b data-i="more">More coming</b></span></div></div><div style="margin-top:32px"><div class="cards"><div class="card">
+<span class="tag">Social Content Execution</span>
+<h3>F&amp;B</h3>
+<p>End-to-end social content: audience targeting, messaging angles, and content volume planned and executed against core marketing goals.</p>
+<a class="go" href="https://uwrites.notion.site/F-B-Field-Social-Content-Execution-321189b496b1807eb9b4d78a4da859ce#321189b496b181ceb45cebda344164e4" rel="noopener" target="_blank">View project <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div><div class="card">
+<span class="tag">Social Content Execution</span>
+<h3>Ed-Tech (Reading App)</h3>
+<p>Social content portfolio for a reading app, written to carry a product-led brand voice across every post.</p>
+<a class="go" href="https://www.behance.net/gallery/158240583/Social-Content-Portfolio-Umbalena-Reading-App" rel="noopener" target="_blank">View project <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div><div class="card has-thumbs">
+<span class="tag">Social Content Execution</span>
+<h3>Education (American University)</h3>
+<p>Social copywriting supporting brand and admissions storytelling for a university audience.</p>
+<div class="thumb-grid">
+<figure class="thumb crop">
+<span class="lbl">English caption</span>
+<button aria-label="Enlarge: AUV Open Day English caption" type="button"><img alt="AUV Facebook post with English caption about the A Day as an AUV-er Open Day series" loading="lazy" src="assets/img-26.webp"/></button>
+</figure>
+<figure class="thumb crop">
+<span class="lbl">Vietnamese caption</span>
+<button aria-label="Enlarge: AUV Open Day Vietnamese caption" type="button"><img alt="Vietnamese version of the AUV Open Day caption with contact details and hashtags" loading="lazy" src="assets/img-27.webp"/></button>
+</figure>
+<figure class="thumb wide">
+<span class="lbl">Event photos</span>
+<button aria-label="Enlarge: AUV Open Day event photos" type="button"><img alt="Photo grid from the AUV Open Day post: students on campus, a photo frame and a green-screen studio" loading="lazy" src="assets/img-28.webp"/></button>
+</figure>
+</div>
+<a class="go" href="https://www.facebook.com/theAmericanUniversityinVietnam" rel="noopener" target="_blank">View project <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div><div class="card">
+<span class="tag">Mock Project</span>
+<h3>Canvas Assignment Submission Guide<span class="client-sub">Student Guide</span></h3>
+<p>A step-by-step walkthrough for students submitting assignments on the Canvas LMS.</p>
+<div style="display:flex; gap:14px; margin-top:2px;">
+<a class="go" href="https://uwrites.notion.site/CANVAS-ASSIGNMENT-SUBMISSION-GUIDE-STUDENT-VERSION-2df189b496b180ce83a0cc6c21c08e9d" rel="noopener" target="_blank">Read in English <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+<a class="go" href="https://uwrites.notion.site/H-NG-D-N-N-P-B-I-T-P-TR-N-CANVAS-STUDENT-GUIDE-2df189b496b1806d93f3fcd6ab5a86b2" rel="noopener" target="_blank">Đọc tiếng Việt <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div>
+</div><div class="card">
+<span class="tag">My Project</span>
+<h3>Google Maps Reviews<span class="client-sub">Management &amp; Optimization Guide</span></h3>
+<p>A practical guide to monitoring, responding to, and optimizing Google Business Profile reviews.</p>
+<a class="go" href="https://uwrites.notion.site/GOOGLE-MAPS-REVIEWS-MANAGEMENT-AND-OPTIMIZATION-GUIDE-2df189b496b180a6ac03cca9700fc185" rel="noopener" target="_blank">Read guide <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div><div class="card">
+<span class="tag">My Project</span>
+<h3>Hướng dẫn đọc sách<span class="client-sub">Trên điện thoại &amp; máy tính bảng</span></h3>
+<p>A user guide for reading e-books comfortably across phone and tablet devices.</p>
+<a class="go" href="https://uwrites.notion.site/H-NG-D-N-C-S-CH-TR-N-I-N-THO-I-M-Y-T-NH-B-NG-2da189b496b18067bef4eb720e05ae9f" rel="noopener" target="_blank">Xem hướng dẫn <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div></div></div></section><section class="sub" id="s-optimization"><h2><span class="plus">+</span>Optimization</h2><div class="conf"><svg fill="none" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24"><rect height="9" width="14" x="5" y="11"></rect><path d="M8 11V8a4 4 0 018 0v3"></path></svg><div><b data-i="rpt">Weekly · monthly · quarterly reports</b><p data-i="conf">Confidential. Evidence of capability will be shared during the interview.</p><span class="chips"><i data-i="wk">Weekly</i><i data-i="mo">Monthly</i><i data-i="qt">Quarterly</i></span></div></div></section><a class="next" href="#paid-ads"><span data-i="next">Next</span><b>Paid Ads Plan &amp; Content →</b></a></div></section><section class="page" hidden="" id="p-paid-ads"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">III · My career narratives</p><h1>Paid Ads Plan &amp; Content</h1><p class="jump"><a data-sub="meta" href="#paid-ads">+ Meta Ads</a><a data-sub="google" href="#paid-ads">+ Google Ads</a><a data-sub="linkedin" href="#paid-ads">+ LinkedIn Ads</a><a data-sub="mock" href="#paid-ads">+ Ads Campaign (Mock Projects)</a></p><section class="sub" id="s-meta"><h2><span class="plus">+</span>Meta Ads</h2><div class="pvgrid"><a class="pv" href="https://www.facebook.com/share/p/19F7djmKzN/" rel="noopener" target="_blank"><span class="pv-img ph"><span data-i="fp">Facebook post</span></span><span class="pv-cap"><b data-i="ad1">Facebook ad post</b><em data-i="vfb">View on Facebook ↗</em></span><small class="pv-role" data-i="role">(Ad copywriting, brief support, creative asset design coordination, measurement and optimization)</small></a><a class="pv tall" href="https://www.facebook.com/share/r/1ERNBUXhZx/" rel="noopener" target="_blank"><span class="pv-img"><img alt="AUV ad creative" loading="lazy" src="assets/img-29.webp"/></span><span class="pv-cap"><b data-i="ad2">Facebook ad reel</b><em data-i="vfb">View on Facebook ↗</em></span><small class="pv-role" data-i="role">(Ad copywriting, brief support, creative asset design coordination, measurement and optimization)</small></a><a class="pv tall" href="https://www.facebook.com/share/p/1EudXEcT65/" rel="noopener" target="_blank"><span class="pv-img"><img alt="AUV flagship programs ad" loading="lazy" src="assets/img-30.webp"/></span><span class="pv-cap"><b data-i="ad1">Facebook ad post</b><em data-i="vfb">View on Facebook ↗</em></span><small class="pv-role" data-i="role">(Ad copywriting, brief support, creative asset design coordination, measurement and optimization)</small></a></div></section><section class="sub" id="s-google"><h2><span class="plus">+</span>Google Ads</h2><div class="coming-soon"><span class="hex-dot"></span><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></div></section><section class="sub" id="s-linkedin"><h2><span class="plus">+</span>LinkedIn Ads</h2><div class="coming-soon"><span class="hex-dot"></span><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></div></section><section class="sub" id="s-mock"><h2><span class="plus">+</span>Ads Campaign (Mock Projects)</h2><p class="subnote" data-i="mock">Mock project: an anonymized B2B SaaS growth case study covering creator selection, a paid media review and a reporting rhythm. Brand name and figures are changed and illustrative.</p><div aria-label="Ads campaign mock project slides" aria-roledescription="carousel" class="deck" role="region" tabindex="0"><div class="deck-view"><div class="deck-track"><figure aria-label="Slide 1 of 13" class="deck-slide"><button aria-label="Enlarge slide 1" type="button"><img loading="lazy" decoding="async" alt="Cover: creator, paid media and reporting plan" height="900" src="assets/img-31.webp" width="1600"/></button></figure><figure aria-label="Slide 2 of 13" class="deck-slide"><button aria-label="Enlarge slide 2" type="button"><img loading="lazy" decoding="async" alt="Creator calculations" height="1251" src="assets/img-32.webp" width="1600"/></button></figure><figure aria-label="Slide 3 of 13" class="deck-slide"><button aria-label="Enlarge slide 3" type="button"><img loading="lazy" decoding="async" alt="Creator ranking" height="1537" src="assets/img-33.webp" width="1600"/></button></figure><figure aria-label="Slide 4 of 13" class="deck-slide"><button aria-label="Enlarge slide 4" type="button"><img loading="lazy" decoding="async" alt="Pilot and outreach" height="1246" src="assets/img-34.webp" width="1600"/></button></figure><figure aria-label="Slide 5 of 13" class="deck-slide"><button aria-label="Enlarge slide 5" type="button"><img loading="lazy" decoding="async" alt="Creator brief" height="1620" src="assets/img-35.webp" width="1600"/></button></figure><figure aria-label="Slide 6 of 13" class="deck-slide"><button aria-label="Enlarge slide 6" type="button"><img loading="lazy" decoding="async" alt="Risks and questions" height="1295" src="assets/img-36.webp" width="1600"/></button></figure><figure aria-label="Slide 7 of 13" class="deck-slide"><button aria-label="Enlarge slide 7" type="button"><img loading="lazy" decoding="async" alt="Paid media calculations" height="1252" src="assets/img-37.webp" width="1600"/></button></figure><figure aria-label="Slide 8 of 13" class="deck-slide"><button aria-label="Enlarge slide 8" type="button"><img loading="lazy" decoding="async" alt="Paid media interpretation" height="1499" src="assets/img-38.webp" width="1600"/></button></figure><figure aria-label="Slide 9 of 13" class="deck-slide"><button aria-label="Enlarge slide 9" type="button"><img loading="lazy" decoding="async" alt="Budget allocation" height="1670" src="assets/img-39.webp" width="1600"/></button></figure><figure aria-label="Slide 10 of 13" class="deck-slide"><button aria-label="Enlarge slide 10" type="button"><img loading="lazy" decoding="async" alt="Checks before scaling" height="780" src="assets/img-40.webp" width="1600"/></button></figure><figure aria-label="Slide 11 of 13" class="deck-slide"><button aria-label="Enlarge slide 11" type="button"><img loading="lazy" decoding="async" alt="Measurement chain" height="1043" src="assets/img-41.webp" width="1600"/></button></figure><figure aria-label="Slide 12 of 13" class="deck-slide"><button aria-label="Enlarge slide 12" type="button"><img loading="lazy" decoding="async" alt="Weekly report" height="1229" src="assets/img-42.webp" width="1600"/></button></figure><figure aria-label="Slide 13 of 13" class="deck-slide"><button aria-label="Enlarge slide 13" type="button"><img loading="lazy" decoding="async" alt="Weekly routine" height="1201" src="assets/img-43.webp" width="1600"/></button></figure></div></div><div class="deck-ctl"><button aria-label="Previous slide" class="deck-btn" data-dir="-1" type="button">←</button><span class="deck-count"><b>1</b> / 13</span><button aria-label="Next slide" class="deck-btn" data-dir="1" type="button">→</button></div></div></section><a class="next" href="#video"><span data-i="next">Next</span><b>Video Content &amp; Visual Content →</b></a></div></section><section class="page" hidden="" id="p-video"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">IV · My career narratives</p><h1>Video Content &amp; Visual Content</h1><p class="sublede" data-i="vsub">(Cover ideas, scripts, filming support, subtitles, captions, …)</p><p class="jump"><a data-sub="long-videos" href="#video">+ Long-form videos</a><a data-sub="short-videos" href="#video">+ Short-form videos</a></p><section class="sub" id="s-long-videos"><h2><span class="plus">+</span>Long-form videos</h2><div class="ytgrid"><figure class="yt"><button aria-label="Play: Testimonial video" class="yt-btn" data-yt="Au0ZT2gmPMA" type="button"><span class="yt-play"></span></button><figcaption><b data-i="yt1">Testimonial video</b><a data-i="ytw" href="https://youtu.be/Au0ZT2gmPMA" rel="noopener" target="_blank">Watch on YouTube ↗</a></figcaption></figure><figure class="yt"><button aria-label="Play: Infographic video" class="yt-btn" data-yt="8auArvkn-M4" type="button"><span class="yt-play"></span></button><figcaption><b data-i="yt2">Infographic video</b><a data-i="ytw" href="https://www.youtube.com/watch?v=8auArvkn-M4" rel="noopener" target="_blank">Watch on YouTube ↗</a></figcaption></figure><figure class="yt"><div class="yt-btn ph"><span class="dots big"><i></i><i></i><i></i></span></div><figcaption><b data-i="yt3">Campus tour video</b><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></figcaption></figure></div></section><section class="sub" id="s-short-videos"><h2><span class="plus">+</span>Short-form videos</h2><div class="cards"><div class="card">
+<span class="tag">Employer Branding</span>
+<h3>TikTok Content Strategy</h3>
+<p>A dedicated showcase of TikTok content strategy work, from ideation to execution.</p>
+<a class="go" href="https://by-uyen-ngo-tiktok-content-strategy.my.canva.site/" rel="noopener" target="_blank">View hub <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div><div class="card has-thumbs">
+<span class="tag">Social Content Execution</span>
+<h3>Education (School System Brand)</h3>
+<p>Ongoing social copywriting supporting an international school's brand presence and community voice.</p>
+<div class="thumb-grid">
+<figure class="thumb">
+<span class="lbl">Sports Day 2025</span>
+<button aria-label="Enlarge: APU ES Sports Day 2025" type="button"><img alt="APU Facebook video still: APU ES Sports Day 2025, Relive the Energy, young students doing sports activities in a gym" loading="lazy" src="assets/img-44.webp"/></button>
+</figure>
+<figure class="thumb">
+<span class="lbl">ES Assembly</span>
+<button aria-label="Enlarge: APU ES Assembly" type="button"><img alt="APU Facebook video still: APU ES Assembly, Wonderful bonding moments, students seated on the hall floor" loading="lazy" src="assets/img-45.webp"/></button>
+</figure>
+</div>
+<a class="go" href="https://www.facebook.com/apuschool" rel="noopener" target="_blank">View project <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div></div></section><a class="next" href="#long-form"><span data-i="next">Next</span><b>Long-form Content →</b></a></div></section><section class="page" hidden="" id="p-long-form"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">V · My career narratives</p><h1>Long-form Content</h1><p class="jump"><a data-sub="seo" href="#long-form">+ SEO</a><a data-sub="pr" href="#long-form">+ PR</a><a data-sub="b2b" href="#long-form">+ B2B</a></p><section class="sub" id="s-seo"><h2><span class="plus">+</span>SEO</h2><div class="cards"><div class="card list-card">
+<span class="tag">Blog / SEO</span>
+<h3>Umbalena<span class="client-sub">Blog Content</span></h3>
+<p class="intro">Long-form parenting &amp; early-childhood-education articles written for SEO and organic reach.</p>
+<ul class="link-list">
+<li><a href="https://umbalena.vn/bai-viet/nghe-loi-khuyen-cua-chuyen-gia-chon-sach-dung-cho-tre-tu-0-3-tuoi.html" rel="noopener" target="_blank">Nghe lời khuyên của chuyên gia - chọn sách đúng cho trẻ từ 0–3 tuổi <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/day-tre-am-hieu-ve-tai-chinh-financial-literacy-chua-bao-gio-la-qua-som.html" rel="noopener" target="_blank">Dạy trẻ am hiểu về tài chính (Financial Literacy) chưa bao giờ là quá sớm <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/2-sieu-thu-thuat-de-con-tu-chon-sach-phu-hop-cho-chinh-minh.html" rel="noopener" target="_blank">2 siêu thủ thuật để con tự chọn sách phù hợp cho chính mình <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/loi-ich-an-sau-so-thich-la-cua-con.html" rel="noopener" target="_blank">Lợi ích ẩn sau sở thích là của con <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/con-noi-bay-roi-day-sao.html" rel="noopener" target="_blank">Con nói bậy, rồi dạy sao? <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/chien-luoc-thong-minh-day-con-hoc-tot-nho-mo-hinh-hoc-tap-vark.html" rel="noopener" target="_blank">Chiến lược thông minh dạy con học tốt nhờ mô hình học tập VARK <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/5-buoc-day-con-ky-nang-giai-quyet-van-de.html" rel="noopener" target="_blank">5 bước dạy con kỹ năng giải quyết vấn đề <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/choi-cung-la-loai-nhiem-vu-can-giao-cho-tre.html" rel="noopener" target="_blank">Chơi cũng là loại nhiệm vụ cần giao cho trẻ <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/con-hay-bam-me-biet-lam-sao.html" rel="noopener" target="_blank">Con hay bám mẹ, biết làm sao? <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/con-khong-a-nguoi-lon-lai-la-cau-chuyen-vui-cua-nao-bo.html" rel="noopener" target="_blank">Con không à? Người lớn lại là câu chuyện vui của não bộ <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/3-sieu-pham-sach-so-dau-doi-cho-tre-0-3-tuoi.html" rel="noopener" target="_blank">3 siêu phẩm sách số đầu đời cho trẻ 0–3 tuổi <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://umbalena.vn/bai-viet/doc-to-bi-kip-tao-thoi-quen-khien-tre-doc-hoai-khong-chan.html" rel="noopener" target="_blank">Đọc to: bí kíp tạo thói quen khiến trẻ đọc hoài không chán <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+</ul>
+</div><div class="card list-card">
+<span class="tag">Content Hub</span>
+<h3>Cybersecurity Content Creator<span class="client-sub">Ongoing content hub</span></h3>
+<p class="intro">A running collection of security-awareness content written for a non-technical audience.</p>
+<ul class="link-list">
+<li><a href="https://ngo-chloe-u-cybersecurity-contentcreator.my.canva.site/" rel="noopener" target="_blank">View the full content hub ↗ <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://app.notion.com/Blog-Post-B-O-C-O-AN-NINH-2025-5-L-H-NG-WEBSITE-PH-BI-N-C-CH-V-L-I-CHO-NON-TECH-2df189b496b18080aa82e1d4d38de57b?pvs=21" rel="noopener" target="_blank">[Blog Post] Báo cáo an ninh 2025: 5 lỗ hổng website phổ biến &amp; cách "vá lỗi" cho non-tech <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+</ul>
+</div></div></section><section class="sub" id="s-pr"><h2><span class="plus">+</span>PR</h2><div class="cards"><div class="card list-card">
+<span class="tag">Press &amp; PR</span>
+<h3>APU &amp; AUV<span class="client-sub">Media Coverage</span></h3>
+<p class="intro">Press placements and PR storytelling covering milestones, scholarships, and leadership at APU and the American University in Vietnam.</p>
+<ul class="link-list">
+<li><a href="https://apu.edu.vn/apu-american-international-schools-marks-significant-achievement-with-28-million-in-scholarships-for-2025-graduates" rel="noopener" target="_blank">APU American International Schools marks significant achievement with $28 million in scholarships for 2025 graduates <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://en.baoquocte.vn/congratulations-to-apu-class-of-2024-graduates-on-conquering-prestigious-universities-in-the-us-and-worldwide-281913.html" rel="noopener" target="_blank">Congratulations to APU class of 2024 graduates on conquering prestigious universities in the US and worldwide <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://en.baoquocte.vn/inspiring-educational-leader-with-a-sustainable-vision-306901.html" rel="noopener" target="_blank">Inspiring educational leader with a sustainable vision <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+<li><a href="https://tapchigiaoduc.edu.vn/article/90353/174/tap-doan-phat-trien-giao-duc-apu-xay-dung-he-sinh-thai-hoc-tap-toan-dien-dao-tao-the-he-cong-dan-toan-cau/" rel="noopener" target="_blank">Tập đoàn Phát triển Giáo dục APU: Xây dựng hệ sinh thái học tập toàn diện, đào tạo thế hệ công dân toàn cầu <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a></li>
+</ul>
+</div></div></section><section class="sub" id="s-b2b"><h2><span class="plus">+</span>B2B</h2><div class="cards"><div class="card">
+<span class="tag">Landing Page</span>
+<h3>Umbalena for Business</h3>
+<p>A B2B landing page introducing Umbalena's digital reading library as a partnership solution for schools and learning centers.</p>
+<a class="go" href="#b2b-umbalena">View project <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div><div class="card">
+<span class="tag">Landing Page</span>
+<h3>APU &amp; AUV for Business</h3>
+<p>A B2B landing page promoting an APU-er/AUV-er experience day and partner scholarship program for corporate partners.</p>
+<a class="go" href="#b2b-apu-auv">View project <svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+</div></div></section><a class="next" href="#review"><span data-i="next">Next</span><b>Review Content →</b></a></div></section><section class="page" hidden="" id="p-storyteller"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">I · My career narratives</p><h1>Storyteller</h1><p class="jump"><a data-sub="projects" href="#storyteller">+ Projects</a><a data-sub="blog" href="#storyteller">+ Personal Blog</a></p><section class="sub" id="s-projects"><h2><span class="plus">+</span>Projects</h2><style>
+html[lang=vi] #apu .en,html:not([lang=vi]) #apu .vi{display:none}
+#apu{margin:0 0 56px;font-family:var(--sans);line-height:1.65}
+#apu header{background:#06275e;color:#fff;border-radius:28px 28px 120px 28px;padding:clamp(24px,5vw,56px)}
+#apu header p{margin:0;color:#ffd66b;font-weight:600}
+#apu h3{font:800 clamp(2rem,6vw,4.2rem)/1.14 var(--display);margin:12px 0;text-wrap:balance;letter-spacing:-.02em}
+#apu svg{width:100%;overflow:visible}#apu path{fill:none;stroke-linecap:round}
+#apu .bed{stroke:#ffffff26;stroke-width:30}#apu .dash{stroke:#fff;stroke-width:3;stroke-dasharray:14 18;animation:ad 1s linear infinite}
+#apu circle{fill:#ffd66b;animation:ag 6s ease-in-out infinite}
+#apu ol{list-style:none;margin:0 0 0 16px;padding:40px 0 0 clamp(22px,4vw,52px);border-left:4px dashed var(--line);counter-reset:s}
+#apu ol>li{position:relative;margin-bottom:64px;counter-increment:s}
+#apu ol>li:before{content:counter(s);position:absolute;left:calc(-1*clamp(22px,4vw,52px) - 20px);width:36px;height:36px;border-radius:50%;background:var(--blue);color:var(--bg);display:grid;place-items:center;font-weight:600}
+#apu h4{font:700 clamp(1.25rem,2.6vw,1.75rem)/1.55 var(--display);margin:0 0 12px}
+#apu u{font-weight:800;text-decoration-thickness:3px;text-underline-offset:5px;text-decoration-color:var(--blue)}
+#apu mark{background:linear-gradient(transparent 58%,#ffd66bb0 58%);color:inherit;font-weight:800}
+#apu figure{margin:0 auto;max-width:620px}#apu img{width:100%;aspect-ratio:1;border-radius:18px;display:block}
+#apu figcaption,#apu small{color:var(--mute);font-size:.875rem}#apu figcaption span{display:inline}
+html[lang=vi] #apu figcaption .en,html:not([lang=vi]) #apu figcaption .vi{display:none}
+#apu .arr{text-align:center;font-size:2.4rem;color:var(--blue);animation:aa 1.4s ease-in-out infinite}
+#apu .run i{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--blue);animation:aa 1s infinite}
+#apu .run i:nth-child(2){animation-delay:.15s}#apu .run i:nth-child(3){animation-delay:.3s}
+#apu .tick{overflow:hidden;border-block:1px solid var(--line);padding:10px 0;white-space:nowrap}
+#apu .tick div{display:inline-flex;gap:36px;padding-right:36px;animation:at 35s linear infinite;font-weight:600;color:var(--blue)}
+#apu ul{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+#apu ul a{display:flex;flex-direction:column;gap:6px;height:100%;box-sizing:border-box;padding:20px;border:1px solid var(--line);border-radius:18px;color:inherit;text-decoration:none}
+#apu ul a:hover,#apu ul a:focus-visible{border-color:var(--blue)}
+#apu ul b{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:var(--bg)}
+@keyframes ad{to{stroke-dashoffset:-32}}@keyframes ag{from{offset-distance:0%}to{offset-distance:100%}}@keyframes aa{50%{transform:translateY(-6px)}}@keyframes at{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#apu *{animation:none!important}#apu circle{offset-distance:100%}#apu .tick{white-space:normal}}
+</style><style>html[lang=vi] #stories .en,html:not([lang=vi]) #stories .vi{display:none}
+#stories nav{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line)}#stories nav strong{flex-basis:100%}@media(max-width:560px){#stories nav{position:static;flex-wrap:nowrap;overflow-x:auto}#stories nav strong{display:none}#stories button{flex:none;white-space:nowrap}}
+#stories button{font:600 .95rem var(--sans);color:inherit;background:none;border:2px solid var(--line);border-radius:14px;padding:12px 18px;min-height:48px;cursor:pointer;text-align:left}
+#stories button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+#stories .soon{padding:48px 24px;margin:0 0 40px;border:2px dashed var(--line);border-radius:24px;text-align:center}
+#apu .roles li{border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:16px;padding:22px;font:700 1.1rem/1.5 var(--display)}</style><div id="stories"><nav aria-label="Stories"><strong><span class="vi">Mục lục</span><span class="en">Contents</span></strong><button type="button" data-story="1" aria-pressed="true"><span class="vi">Câu chuyện 1: APU, cầu nối du học Mỹ</span><span class="en">Story 1: APU, a bridge to US study</span></button><button type="button" data-story="2" aria-pressed="false"><span class="vi">Câu chuyện 2: AUV, đại học Mỹ tại Việt Nam</span><span class="en">Story 2: AUV, an American university in Vietnam</span></button><button type="button" data-story="3" aria-pressed="false"><span class="vi">Câu chuyện 3</span><span class="en">Story 3</span></button><button type="button" data-story="visual" aria-pressed="false"><span class="vi">Kể chuyện qua hình ảnh</span><span class="en">Visual storytelling</span></button></nav><script>(function(){var n=document.querySelector("#stories nav");function f(){var h=0;document.querySelectorAll("body *").forEach(function(e){if(e===n||n.contains(e))return;var c=getComputedStyle(e),r=e.getBoundingClientRect();if((c.position==="fixed"||c.position==="sticky")&&r.top<=1&&r.height>0&&r.height<200&&r.width>innerWidth*.8)h=Math.max(h,r.bottom)});n.style.top=h+"px"}addEventListener("scroll",f,{passive:true});addEventListener("resize",f);f()})()</script><article id="apu" data-panel="1">
+<header><p><span class="vi">Câu chuyện 1</span><span class="en">Story 1</span></p>
+<h3><span class="vi">APU – Cầu nối du học Mỹ và xây dựng sự nghiệp quốc tế.</span><span class="en">APU – Your bridge to US study and an international career.</span></h3>
+<svg viewBox="0 0 900 180" aria-hidden="true"><path class="bed" d="M10 150 C160 150 150 40 320 60 S520 170 660 100 S780 20 890 30"/><path class="dash" d="M10 150 C160 150 150 40 320 60 S520 170 660 100 S780 20 890 30"/><circle r="11" style="offset-path:path('M10 150 C160 150 150 40 320 60 S520 170 660 100 S780 20 890 30')"/></svg></header>
+<ol>
+<li><h4><span class="vi"><u>Hàng năm</u>, học sinh, sinh viên APU rộng cơ hội nhận <u>học bổng</u>, <mark>chuyển tiếp dễ dàng</mark> đến các trường đại học danh giá tại Hoa Kỳ và trên thế giới.</span><span class="en"><u>Every year</u>, APU students gain access to <u>scholarships</u> and <mark>smooth transfer</mark> to prestigious universities in the US and worldwide.</span></h4>
+<p><span class="vi">University of California – Berkeley, University of Sydney, University of British Columbia và hàng loạt trường hàng đầu khác tại Mỹ, Úc, Canada,</span><span class="en">University of California – Berkeley, University of Sydney, University of British Columbia and many more in the US, Australia, Canada,</span> <span class="run" aria-label="…"><i></i><i></i><i></i></span></p>
+<div class="tick" aria-hidden="true"><div><span>UC Berkeley</span><span>University of Sydney</span><span>University of British Columbia</span><span>University of Washington</span><span>Purdue University</span><span>Virginia Tech</span><span>Ohio State University</span><span>University of Melbourne</span><span>Monash University</span><span>University of Connecticut</span><span>UC Berkeley</span><span>University of Sydney</span><span>University of British Columbia</span><span>University of Washington</span><span>Purdue University</span><span>Virginia Tech</span><span>Ohio State University</span><span>University of Melbourne</span><span>Monash University</span><span>University of Connecticut</span></div></div>
+<div class="arr" aria-hidden="true">↓</div><figure><a href="https://www.facebook.com/photo/?fbid=519329100593270&amp;set=a.186941627165354" target="_blank" rel="noopener"><img src="assets/img-46.webp" alt="APU Class of 2024 university offers" loading="lazy"></a><figcaption><span class="vi">Bấm vào ảnh để xem bài trên Facebook</span><span class="en">Click the image to open the Facebook post</span></figcaption></figure></li>
+<li><h4><span class="vi"><mark>Chuyển tiếp dễ dàng</mark> (<u>không cần TOEFL, IELTS, IB, SAT</u>*), tích lũy tín chỉ đại học ngay khi đang học trung học, <u>rút ngắn</u> thời gian học <u>LÊN ĐẾN 2 NĂM</u>.</span><span class="en"><mark>Smooth transfer</mark> (<u>no TOEFL, IELTS, IB or SAT required</u>*), earn university credits in high school and <u>shorten</u> your studies by <u>UP TO 2 YEARS</u>.</span></h4>
+<small><span class="vi">*Áp dụng theo điều kiện của từng chương trình và trường tiếp nhận.</span><span class="en">*Subject to each programme’s and receiving university’s conditions.</span></small>
+<div class="arr" aria-hidden="true">↓</div><figure><a href="https://www.facebook.com/apuschools/posts/pfbid02E5NdUF17jiLKwg5j25efuuFg7vJQeGeRukPqSbHBT2v32kKJosMZNGQnKaiibJHPl" target="_blank" rel="noopener"><img src="assets/img-47.webp" alt="Central Michigan University presentation at APU" width="1345" height="896" style="aspect-ratio:auto;height:auto" loading="lazy"></a><figcaption><span class="vi">Đại diện các đại học Hoa Kỳ, đối tác chiến lược lâu năm của APU, thường xuyên ghé thăm, trao đổi và giải đáp về các chương trình dành riêng cho học sinh APU. </span><span class="en">Representatives of APU’s long-standing US university partners regularly visit to explain programmes reserved for APU students. </span><span class="vi">Bấm vào ảnh để xem bài trên Facebook</span><span class="en">Click the image to open the Facebook post</span></figcaption></figure></li>
+<li><h4><span class="vi">Câu chuyện sự nghiệp thành công của cựu học sinh APU tại Mỹ và trên toàn thế giới</span><span class="en">APU alumni building careers in the US and around the world</span></h4>
+<ul class="roles"><li><span class="vi">Nha sĩ tại Hoa Kỳ</span><span class="en">Dentist in the US</span></li><li><span class="vi">Phó Giáo sư đại học tại Hoa Kỳ</span><span class="en">Associate Professor in the US</span></li><li><span class="vi">Giảng viên đại học, nhà nghiên cứu vật liệu tiên tiến</span><span class="en">University lecturer and advanced materials researcher</span></li><li><span class="vi">Quản lý cấp cao ngành dược phẩm sinh học</span><span class="en">Senior manager in biopharmaceuticals</span></li></ul><p><a href="https://www.apu.edu.vn/cuu-hoc-sinh-apu-khoa-2010-nhung-ngoi-sao-sang-tren-bau-troi-tri-thuc-the-gioi" target="_blank" rel="noopener"><span class="vi">Câu chuyện cựu học sinh khóa 2010</span><span class="en">Class of 2010 alumni stories</span></a></p>
+<p><span class="vi">Chuyên môn trong ngành sản xuất máy bay, bác sĩ nha khoa, tiến sĩ, giáo sư tại Hoa Kỳ,</span><span class="en">Careers in aircraft manufacturing, and as dentists, PhDs and professors in the US,</span> <span class="run" aria-label="…"><i></i><i></i><i></i></span></p>
+<p><a href="https://apu.edu.vn/cau-chuyen-thanh-cong-cua-cuu-hoc-sinh" target="_blank" rel="noopener"><span class="vi">Đọc thêm câu chuyện cựu học sinh APU</span><span class="en">Read more APU alumni stories</span></a></p></li>
+</ol></article><style>
+html[lang=vi] #auv .en,html:not([lang=vi]) #auv .vi{display:none}
+#auv{margin:0 0 56px;font-family:var(--sans);line-height:1.65}
+#auv header{background:#06275e;color:#fff;border-radius:28px 28px 120px 28px;padding:clamp(24px,5vw,56px)}
+#auv header p{margin:0;color:#ffd66b;font-weight:600}
+#auv h3{font:800 clamp(2rem,6vw,4.2rem)/1.14 var(--display);margin:12px 0;text-wrap:balance;letter-spacing:-.02em}
+#auv svg{width:100%;overflow:visible}#auv path{fill:none;stroke-linecap:round}
+#auv .bed{stroke:#ffffff26;stroke-width:30}#auv .dash{stroke:#fff;stroke-width:3;stroke-dasharray:14 18;animation:ad 1s linear infinite}
+#auv circle{fill:#ffd66b;animation:ag 6s ease-in-out infinite}
+#auv ol{list-style:none;margin:0 0 0 16px;padding:40px 0 0 clamp(22px,4vw,52px);border-left:4px dashed var(--line);counter-reset:s}
+#auv ol>li{position:relative;margin-bottom:64px;counter-increment:s}
+#auv ol>li:before{content:counter(s);position:absolute;left:calc(-1*clamp(22px,4vw,52px) - 20px);width:36px;height:36px;border-radius:50%;background:var(--blue);color:var(--bg);display:grid;place-items:center;font-weight:600}
+#auv h4{font:700 clamp(1.25rem,2.6vw,1.75rem)/1.55 var(--display);margin:0 0 12px}
+#auv u{font-weight:800;text-decoration-thickness:3px;text-underline-offset:5px;text-decoration-color:var(--blue)}
+#auv mark{background:linear-gradient(transparent 58%,#ffd66bb0 58%);color:inherit;font-weight:800}
+#auv figure{margin:0 auto;max-width:620px}#auv img{width:100%;aspect-ratio:1;border-radius:18px;display:block}
+#auv figcaption,#auv small{color:var(--mute);font-size:.875rem}#auv figcaption span{display:inline}
+html[lang=vi] #auv figcaption .en,html:not([lang=vi]) #auv figcaption .vi{display:none}
+#auv .arr{text-align:center;font-size:2.4rem;color:var(--blue);animation:aa 1.4s ease-in-out infinite}
+#auv .run i{display:inline-block;width:7px;height:7px;margin:0 2px;border-radius:50%;background:var(--blue);animation:aa 1s infinite}
+#auv .run i:nth-child(2){animation-delay:.15s}#auv .run i:nth-child(3){animation-delay:.3s}
+#auv .tick{overflow:hidden;border-block:1px solid var(--line);padding:10px 0;white-space:nowrap}
+#auv .tick div{display:inline-flex;gap:36px;padding-right:36px;animation:at 35s linear infinite;font-weight:600;color:var(--blue)}
+#auv ul{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+#auv ul a{display:flex;flex-direction:column;gap:6px;height:100%;box-sizing:border-box;padding:20px;border:1px solid var(--line);border-radius:18px;color:inherit;text-decoration:none}
+#auv ul a:hover,#auv ul a:focus-visible{border-color:var(--blue)}
+#auv ul b{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:var(--bg)}
+@media(prefers-reduced-motion:reduce){#auv *{animation:none!important}#auv circle{offset-distance:100%}#auv .tick{white-space:normal}}
+
+#auv img{aspect-ratio:auto;height:auto}
+#auv header{border-radius:120px 28px 28px 28px}
+#auv h3{font-size:clamp(1.55rem,3.6vw,2.7rem);line-height:1.4;max-width:26ch;margin:14px 0 8px;letter-spacing:-.01em}
+#auv .route svg{display:block;width:100%;height:auto}
+#auv .bed{stroke:none}
+#auv .dash{stroke:#ffffffa6;stroke-width:2;stroke-dasharray:6 10}
+#auv .stop{fill:#06275e;stroke:#ffd66b;stroke-width:4;animation:none}
+#auv .plane{animation:ag 7s ease-in-out infinite;offset-rotate:auto}
+#auv .plane path{fill:#ffd66b;stroke:none}
+#auv .legs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font:700 .95rem/1.4 var(--display);color:#fff}
+#auv .legs div:nth-child(2){text-align:center}#auv .legs div:nth-child(3){text-align:right}
+#auv .pillars{margin:24px 0 0}
+#auv .pillars li{border:1px solid var(--line);border-top:5px solid var(--blue);border-radius:16px;padding:22px;font:700 1.08rem/1.55 var(--display)}
+#auv .majors{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(24px,4vw,56px);align-items:center;margin-top:24px}
+#auv .progs{display:block;margin:0}
+#auv .progs li{padding:13px 0;border-bottom:1px solid var(--line);font:600 1.02rem/1.5 var(--sans)}
+#auv .progs li.key{font:800 clamp(1.45rem,2.8vw,2rem)/1.35 var(--display);padding:16px 0}
+#auv .progs li.key mark{font-weight:inherit}
+#auv .majors img{box-shadow:0 30px 50px -30px #06275e99}
+#auv figcaption{margin-top:10px}
+#auv .summit{margin-top:56px;padding-top:40px;border-top:1px solid var(--line)}
+#auv h5{font:700 clamp(1.12rem,2.2vw,1.45rem)/1.6 var(--display);max-width:36ch;margin:0 auto 22px;text-align:center;text-wrap:balance}
+#auv .summit figure{max-width:720px}
+#auv .perks{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:#06275e;color:#fff;border-radius:22px;margin:26px 0 12px}
+#auv .perks li{padding:28px 24px}#auv .perks li+li{border-left:1px solid #ffffff30}
+#auv .perks strong{display:block;color:#ffd66b;font:800 clamp(1.25rem,2.2vw,1.6rem)/1.4 var(--display);margin-bottom:8px}
+#auv .perks p{margin:0;font-size:.95rem;text-align:left}
+#auv .reel{max-width:760px;margin-top:8px}
+#auv .play{display:block;position:relative}
+#auv .play i{position:absolute;left:50%;top:44%;width:68px;height:68px;margin:-34px;border-radius:50%;background:#06275ed9;border:3px solid #ffd66b;box-sizing:border-box}
+#auv .play i:after{content:"";position:absolute;left:25px;top:19px;border-left:21px solid #fff;border-block:12px solid transparent}
+#auv .motto{margin:0;padding:30px 0 0;border-top:1px solid var(--line);text-align:center;font:italic 600 clamp(1.2rem,2.6vw,1.7rem)/1.6 var(--display);color:var(--blue)}
+@media(max-width:760px){#auv .majors,#auv .perks{grid-template-columns:1fr}#auv .majors figure{max-width:360px}#auv .perks li+li{border-left:0;border-top:1px solid #ffffff30}#auv header{border-radius:64px 22px 22px 22px}#auv .legs{font-size:.82rem}#auv .play i{width:48px;height:48px;margin:-24px}#auv .play i:after{left:17px;top:13px;border-left-width:15px;border-block-width:8px}}
+@media(prefers-reduced-motion:reduce){#auv .plane{offset-distance:72%}}</style><article id="auv" data-panel="2" hidden>
+<header><p><span class="vi">Câu chuyện 2</span><span class="en">Story 2</span></p>
+<h3><span class="vi">Học Đại học tại Việt Nam, nhận bằng quốc tế, chuyển tiếp dễ dàng lên bậc học cao hơn tại Hoa Kỳ và trên thế giới.</span><span class="en">Study in Vietnam, earn an international degree and move smoothly on to further study in the US and worldwide.</span></h3>
+<div class="route" aria-hidden="true"><svg viewBox="0 0 900 150"><path class="dash" d="M40 130 C260 -10 640 -10 860 130"/><circle class="stop" cx="40" cy="130" r="9"/><circle class="stop" cx="450" cy="25" r="9"/><circle class="stop" cx="860" cy="130" r="9"/><g class="plane" style="offset-path:path('M40 130 C260 -10 640 -10 860 130')"><path d="M22 0L-14 -15L-6 0L-14 15Z"/></g></svg>
+<div class="legs"><div><span class="vi">Việt Nam</span><span class="en">Vietnam</span></div><div><span class="vi">Bằng quốc tế</span><span class="en">International degree</span></div><div><span class="vi">Hoa Kỳ và thế giới</span><span class="en">US and worldwide</span></div></div></div></header>
+<ol>
+<li><h4><span class="vi">Học theo <mark>chuẩn quốc tế</mark> ngay tại Việt Nam</span><span class="en">An <mark>international-standard</mark> education, right here in Vietnam</span></h4>
+<ul class="pillars"><li><span class="vi">Chương trình học chuẩn quốc tế</span><span class="en">International-standard curriculum</span></li><li><span class="vi">Liên kết với các trường đại học đối tác</span><span class="en">Links with partner universities</span></li><li><span class="vi">Đội ngũ giáo sư quốc tế</span><span class="en">International faculty</span></li></ul></li>
+<li><h4><span class="vi">Đào tạo các <u>chương trình trọng điểm</u>, tương đương các trường đại học trên thế giới</span><span class="en"><u>Key programmes</u> on a par with universities around the world</span></h4>
+<div class="majors"><ul class="progs"><li class="key"><mark><span class="vi">Bán dẫn</span><span class="en">Semiconductors</span></mark></li><li class="key"><mark><span class="vi">Kỹ sư hàng không</span><span class="en">Aerospace Engineering</span></mark></li><li><span class="vi">Khoa học máy tính và Kỹ thuật</span><span class="en">Computer Science and Engineering</span></li><li><span class="vi">Quản trị kinh doanh quốc tế</span><span class="en">International Business Management</span></li><li><span class="vi">Truyền thông</span><span class="en">Communication &amp; Media</span></li><li><span class="vi">Khoa học sức khỏe</span><span class="en">Health Science</span></li><li><span class="vi">Điều dưỡng</span><span class="en">Nursing</span></li></ul>
+<figure><a href="https://www.facebook.com/photo?fbid=992338799974629&amp;set=a.164967279378456" target="_blank" rel="noopener"><img src="assets/img-48.webp" alt="Poster of AUV key programmes" width="800" height="1422" loading="lazy"></a><figcaption><span class="vi">Bấm vào ảnh để xem bài trên Facebook</span><span class="en">Click the image to open the Facebook post</span></figcaption></figure></div>
+<div class="summit"><h5><span class="vi">Hội nghị bán dẫn – Tiền đề tiên phong phát triển ngành học bán dẫn tại Việt Nam</span><span class="en">Semiconductor conference: laying the groundwork for semiconductor education in Vietnam</span></h5>
+<figure><a href="https://www.facebook.com/theAmericanUniversityinVietnam/posts/pfbid0Rid1h2hzxQnzziqnVTYorTjx8uRawBXPPm6VhN2brf9SWLX1JfWCR1tCTQAuLJQUl" target="_blank" rel="noopener"><img src="assets/img-49.webp" alt="Welcome to AUV, Learning Today Leading Tomorrow" width="798" height="481" loading="lazy"></a><figcaption><span class="vi">Bấm vào ảnh để xem bài trên Facebook</span><span class="en">Click the image to open the Facebook post</span></figcaption></figure></div></li>
+<li><h4><span class="vi">Sinh viên tốt nghiệp AUV nhận <u>học bổng</u> và được <mark>tuyển thẳng</mark> vào chương trình Thạc sĩ tại trường đại học hàng đầu Hoa Kỳ, đối tác chiến lược của AUV.</span><span class="en">AUV graduates receive <u>scholarships</u> and <mark>direct admission</mark> to a Master’s programme at a leading US university, an AUV strategic partner.</span></h4>
+<ul class="perks"><li><strong><span class="vi">Học bổng và tuyển thẳng</span><span class="en">Scholarship and direct entry</span></strong><p><span class="vi">Vào thẳng chương trình Thạc sĩ</span><span class="en">Straight into the Master’s programme</span></p></li><li><strong><span class="vi">Không cần GMAT/GRE*</span><span class="en">No GMAT/GRE*</span></strong><p><span class="vi">Khi xét tuyển chương trình Thạc sĩ</span><span class="en">When applying to the Master’s programme</span></p></li><li><strong><span class="vi">Chưa đến 1 năm</span><span class="en">Under 1 year</span></strong><p><span class="vi">Chuyển tiếp tín chỉ, rút ngắn thời gian học Thạc sĩ</span><span class="en">Transfer credits and shorten your Master’s</span></p></li></ul>
+<small><span class="vi">*Áp dụng theo điều kiện của từng chương trình và trường tiếp nhận.</span><span class="en">*Subject to each programme’s and receiving university’s conditions.</span></small>
+<div class="arr" aria-hidden="true">↓</div><figure class="reel"><a class="play" href="https://www.facebook.com/reel/1577574169943655" target="_blank" rel="noopener"><img src="assets/img-50.webp" alt="Central Michigan University commencement ceremony, 13 December 2025" width="1320" height="630" loading="lazy"><i aria-hidden="true"></i></a>
+<figcaption><span class="vi">Cựu sinh viên AUV nhận bằng MBA tại Central Michigan University, Hoa Kỳ, ngày 13/12/2025. </span><span class="en">An AUV alumna receives an MBA from Central Michigan University, USA, on 13 December 2025. </span><span class="vi">Bấm vào ảnh để xem video trên Facebook</span><span class="en">Click the image to watch the video on Facebook</span></figcaption></figure></li>
+</ol><p class="motto">Learning Today, Leading Tomorrow</p></article><p class="soon" data-panel="3" hidden><span class="soonx"><span class="vi">Sẽ cập nhật sớm thuii</span><span class="en">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></p><style>#visual h3{font:800 clamp(1.8rem,4.6vw,3.2rem)/1.2 var(--display);margin:8px 0 14px;text-wrap:balance}
+#visual .by{display:flex;align-items:center;gap:10px;color:var(--mute);margin:0 0 56px}#visual .by .rose-mark{width:12px;height:24px;flex:none}
+#visual .vw{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;padding:clamp(28px,4vw,52px) 0;border-top:1px solid var(--line)}
+#visual .no{font:300 clamp(3rem,8vw,5.5rem)/1 var(--display);color:transparent;-webkit-text-stroke:1px var(--blue)}
+#visual h4{font:700 clamp(1.5rem,3vw,2.1rem)/1.2 var(--display);margin:0 0 8px}
+#visual .tags{font:600 .78rem var(--sans);letter-spacing:.14em;color:var(--blue);margin:0 0 14px}
+#visual .vw p{max-width:56ch}#visual .vlink{display:inline-block;margin-top:6px;padding:10px 0;font-weight:600;color:var(--blue);border-bottom:1px solid currentColor}
+#visual .days{grid-column:2;list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,64px));gap:8px;padding:0;margin:22px 0 0}
+#visual .days li{aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--line);border-radius:6px;font:600 .7rem var(--display);color:var(--blue)}
+#visual .gal{grid-column:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:660px;margin-top:26px}
+#visual .gal button{aspect-ratio:1;min-width:0;padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden}
+#visual .gal img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+#visual .gal button:hover img{transform:scale(1.05)}
+#visual .gal button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:760px){#visual .gal{grid-column:1}}
+@media(max-width:560px){#visual .gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#visual .gal button{border-radius:8px}}
+@media(prefers-reduced-motion:reduce){#visual .gal img{transition:none}#visual .gal button:hover img{transform:none}}
+#visual .sand{grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+#visual .sand figure{margin:0;border-radius:6px;overflow:hidden;box-shadow:0 36px 60px -34px rgba(122,74,18,.6)}
+#visual .sand img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 100%}
+#visual blockquote{margin:26px 0 0;padding-left:20px;border-left:2px solid var(--blue);font:500 clamp(1.05rem,1.8vw,1.3rem)/1.75 var(--display)}#visual cite{display:block;margin-top:12px;font:400 .85rem var(--sans);letter-spacing:.06em;color:var(--mute)}
+@media(max-width:760px){#visual .vw,#visual .sand{grid-template-columns:1fr}#visual .days{grid-column:1;grid-template-columns:repeat(5,minmax(0,1fr))}#visual .sand figure{max-width:300px}}</style><div id="visual" data-panel="visual" hidden><h3><span class="vi">Kể chuyện qua hình ảnh</span><span class="en">Visual storytelling</span></h3><p class="by"><i class="rose-mark" aria-hidden="true"></i><span class="vi">Vẽ bởi mìn hihi, sử dụng Adobe Illustrator</span><span class="en">Drawn by me in Adobe Illustrator</span></p>
+<article class="vw"><span class="no">01</span><div><h4>Alphabet-Animal Stories</h4><p class="tags">#ANIMALPHABET_CHALLENGE · #24DAYS</p><p><span class="vi">Dự án khóa học: thử thách 24 ngày kể chuyện bằng chữ cái và động vật.</span><span class="en">A course project: a 24-day challenge telling stories with letters and animals.</span></p><a class="vlink" href="https://www.behance.net/gallery/87689945/Course-Project-ANIMALPHABET_CHALLENGE-24DAYS" target="_blank" rel="noopener"><span class="vi">Xem dự án trên Behance ↗</span><span class="en">View the project on Behance ↗</span></a></div><div class="gal"><button type="button" aria-label="Enlarge: Red cape and golden horns"><img src="assets/img-51.webp" alt="Red cape and golden horns" width="1400" height="1014" loading="lazy"></button><button type="button" aria-label="Enlarge: Letter C formed by a white cat"><img style="object-position:50% 68%" src="assets/img-52.webp" alt="Letter C formed by a white cat" width="1200" height="1400" loading="lazy"></button><button type="button" aria-label="Enlarge: Letter D with a dolphin"><img style="object-position:50% 84%" src="assets/img-53.webp" alt="Letter D with a dolphin" width="1128" height="1400" loading="lazy"></button><button type="button" aria-label="Enlarge: Elephant built into the letter E"><img src="assets/img-54.webp" alt="Elephant built into the letter E" width="1400" height="989" loading="lazy"></button><button type="button" aria-label="Enlarge: Letter F with a frog"><img style="object-position:50% 91%" src="assets/img-55.webp" alt="Letter F with a frog" width="1113" height="1400" loading="lazy"></button><button type="button" style="background:#291510" aria-label="Enlarge: Geese layered into one letter"><img style="object-fit:contain" src="assets/img-56.webp" alt="Geese layered into one letter" width="990" height="1400" loading="lazy"></button><button type="button" aria-label="Enlarge: Single-line horse in gradient colours"><img src="assets/img-57.webp" alt="Single-line horse in gradient colours" width="1400" height="989" loading="lazy"></button><button type="button" aria-label="Enlarge: Jellyfish forming the letter J"><img style="object-position:50% 81%" src="assets/img-58.webp" alt="Jellyfish forming the letter J" width="989" height="1400" loading="lazy"></button><button type="button" style="background:#000000" aria-label="Enlarge: Deer inside the letter N, What you see is a life"><img style="object-fit:contain" src="assets/img-59.webp" alt="Deer inside the letter N, What you see is a life" width="989" height="1400" loading="lazy"></button><button type="button" style="background:#040706" aria-label="Enlarge: Black Swan poster"><img style="object-fit:contain" src="assets/img-60.webp" alt="Black Swan poster" width="989" height="1400" loading="lazy"></button><button type="button" aria-label="Enlarge: Geometric patterned bird"><img src="assets/img-61.webp" alt="Geometric patterned bird" width="1395" height="1400" loading="lazy"></button><button type="button" aria-label="Enlarge: Wolf wordmark"><img src="assets/img-62.webp" alt="Wolf wordmark" width="1400" height="1400" loading="lazy"></button></div></article>
+<article class="vw sand"><figure><img src="assets/img-63.webp" alt="A figure in a green dress arching backward on a swing above golden water-ripple light" loading="lazy"></figure><div><span class="no">02</span><h4>Sand box</h4><p><span class="vi">Nền là ảnh mình chụp vệt sóng nước đổ bóng lên tường, sau đó mình vẽ thêm bằng pen tool.</span><span class="en">The background is my own photo of water ripples cast on a wall; I then drew over it with the pen tool.</span></p><p><span class="vi">Ý tưởng đến từ một câu nói trong phim Start-Up (Khởi Nghiệp):</span><span class="en">The idea comes from a line in the drama Start-Up:</span></p><blockquote><span class="vi">“Nếu nhìn sân chơi cho trẻ nhỏ, các bạn sẽ thấy họ rải cát để trẻ không bị thương khi ngã. Nơi này giúp bạn không bị thương dù khởi nghiệp thất bại.”</span><span class="en">“Look at a children’s playground: there is sand so kids don’t get hurt when they fall. This place keeps you from getting hurt even if your startup fails.”</span><cite>Start-Up · Khởi Nghiệp</cite></blockquote></div></article></div><script>(function(){var r=document.getElementById('stories');r.querySelectorAll('[data-story]').forEach(function(b){b.onclick=function(){var k=b.dataset.story;r.querySelectorAll('[data-story]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});r.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==k})}})})()</script></div></section><section class="sub" id="s-blog"><h2><span class="plus">+</span>Personal Blog</h2><div class="coming-soon"><span class="hex-dot"></span><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></div></section><a class="next" href="#performance"><span data-i="next">Next</span><b>Performance Content →</b></a></div></section><section class="page" hidden="" id="p-review"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">VI · My career narratives</p><h1>Review Content</h1><p class="jump"><a data-sub="tobe" href="#review">+ To be</a></p><section class="sub" id="s-tobe"><h2><span class="plus">+</span>To be</h2><div class="coming-soon"><span class="hex-dot"></span><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></div></section><a class="next" href="#others"><span data-i="next">Next</span><b>Others →</b></a></div></section><section class="page" hidden="" id="p-others"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">VII · My career narratives</p><h1 data-i="others">Others</h1><p class="jump"><a data-sub="visual" href="#others">+ Visual Projects</a></p><section class="sub" id="s-visual"><h2><span class="plus">+</span>Visual Projects</h2><div class="coming-soon"><span class="hex-dot"></span><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></div></section><a class="next" href="#storyteller"><span data-i="next">Next</span><b>Storyteller →</b></a></div></section>
+<section class="page app" hidden="" id="p-b2b-umbalena"><div class="wrap app-bar"><a class="back" data-i="bkb" data-sub="b2b" href="#long-form">← Long-form Content · B2B</a><span class="app-tag" data-i="lp">Landing page · mock project</span></div><iframe class="app-frame" sandbox="allow-popups allow-popups-to-escape-sandbox" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;vi&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;Umbalena for Business - Thư viện số đồng hành cùng trường học &amp;amp; trung tâm&lt;/title&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+  :root{
+    --paper:#EAF3FA;
+    --paper-raised:#DCEAF6;
+    --ink:#0a1626;
+    --ink-soft:#3f5068;
+    --rule:#c6d8ea;
+    --coral:#0045a4;
+    --coral-ink:#003178;
+    --leaf:#2f7de1;
+    --gold:#6fa3ee;
+    --navy:#0a2f73;
+    --on-coral:#ffffff;
+    --font-display:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;
+    --font-body:'Be Vietnam Pro',system-ui,sans-serif;
+  }
+  :root:not([data-theme=&quot;light&quot;]){
+    @media (prefers-color-scheme: dark){
+      --paper:#06101e;
+      --paper-raised:#0d1b30;
+      --ink:#EAF3FA;
+      --ink-soft:#9db4cf;
+      --rule:#1f3556;
+      --coral:#5E9BFF;
+      --coral-ink:#9cc8ff;
+      --leaf:#7fb0f2;
+      --gold:#a9c8f5;
+      --navy:#A9C2D9;
+      --on-coral:#06101e;
+    }
+  }
+  :root[data-theme=&quot;dark&quot;]{
+    --paper:#06101e;
+    --paper-raised:#0d1b30;
+    --ink:#EAF3FA;
+    --ink-soft:#9db4cf;
+    --rule:#1f3556;
+    --coral:#5E9BFF;
+    --coral-ink:#9cc8ff;
+    --leaf:#7fb0f2;
+    --gold:#a9c8f5;
+    --navy:#A9C2D9;
+    --on-coral:#06101e;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;} }
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{color:inherit;}
+  img{max-width:100%;}
+
+  .wrap{
+    max-width:1080px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+  .prose{
+    max-width:700px;
+  }
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:40;
+    background:color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--rule);
+  }
+  .topbar-inner{
+    max-width:1080px;
+    margin:0 auto;
+    padding:14px 28px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+  }
+  .brandmark{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:1.05rem;
+    letter-spacing:0.01em;
+  }
+  .brandmark span{color:var(--coral-ink);}
+  .topbar .btn{ font-size:0.92rem; padding:9px 18px; }
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-block;
+    font-family:var(--font-body);
+    font-weight:700;
+    font-size:1rem;
+    padding:13px 26px;
+    border-radius:3px;
+    text-decoration:none;
+    border:1.5px solid transparent;
+    cursor:pointer;
+  }
+  .btn-primary{
+    background:var(--coral);
+    color:var(--on-coral);
+  }
+  .btn-ghost{
+    background:transparent;
+    border-color:var(--ink);
+    color:var(--ink);
+  }
+  .btn-on-coral{
+    background:var(--on-coral);
+    color:var(--coral-ink);
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    padding:76px 0 64px;
+    border-bottom:1px solid var(--rule);
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1.35fr 0.9fr;
+    gap:56px;
+    align-items:center;
+  }
+  .kicker{
+    font-family:var(--font-display);
+    font-style:italic;
+    font-size:1.05rem;
+    color:var(--coral-ink);
+    margin:0 0 14px;
+  }
+  h1.headline{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:clamp(2.1rem, 4.3vw, 3.4rem);
+    line-height:1.12;
+    letter-spacing:-0.01em;
+    margin:0 0 22px;
+  }
+  .hero-sub{
+    font-size:1.12rem;
+    color:var(--ink-soft);
+    max-width:54ch;
+    margin:0 0 30px;
+  }
+  .hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom:28px; }
+  .hero-fact{
+    font-size:0.98rem;
+    color:var(--ink-soft);
+    max-width:56ch;
+    padding-top:18px;
+    border-top:1px solid var(--rule);
+  }
+  .hero-fact strong{ color:var(--ink); font-weight:700; }
+
+  .book-art{
+    aspect-ratio:4/5;
+    border-radius:4px;
+    background:
+      linear-gradient(180deg, transparent 0%, transparent 100%),
+      repeating-linear-gradient(90deg, var(--paper-raised) 0 2px, transparent 2px 34px);
+    background-color:var(--paper-raised);
+    border:1px solid var(--rule);
+    position:relative;
+    overflow:hidden;
+  }
+  .book-art::before{
+    content:&quot;&quot;;
+    position:absolute; inset:0;
+    background:
+      radial-gradient(circle at 30% 20%, color-mix(in srgb, var(--coral) 30%, transparent), transparent 45%),
+      radial-gradient(circle at 75% 70%, color-mix(in srgb, var(--leaf) 26%, transparent), transparent 50%),
+      radial-gradient(circle at 20% 80%, color-mix(in srgb, var(--gold) 30%, transparent), transparent 45%);
+  }
+  .book-art .spine{
+    position:absolute; left:22px; top:22px; bottom:22px;
+    width:1px; background:var(--rule);
+  }
+  .book-art .tag{
+    position:absolute; left:44px; bottom:30px; right:24px;
+    font-family:var(--font-display);
+    font-style:italic;
+    font-size:1rem;
+    color:var(--ink-soft);
+  }
+  @media (max-width:820px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .book-art{ order:-1; max-width:280px; margin:0 auto; }
+  }
+
+  /* ---------- table of contents ---------- */
+  .toc-section{ padding:52px 0; border-bottom:1px solid var(--rule); }
+  .toc-title{
+    font-family:var(--font-display);
+    font-size:1.2rem;
+    font-weight:600;
+    margin:0 0 22px;
+  }
+  .toc-list{ list-style:none; margin:0; padding:0; max-width:640px; }
+  .toc-list li{
+    display:flex; align-items:baseline; gap:10px;
+    padding:10px 0;
+    border-bottom:1px dotted var(--rule);
+  }
+  .toc-list li:last-child{ border-bottom:none; }
+  .toc-num{
+    font-family:var(--font-display);
+    color:var(--gold);
+    font-weight:600;
+    width:1.6em;
+    flex:none;
+  }
+  .toc-list a{
+    text-decoration:none;
+    font-weight:600;
+    flex:1;
+  }
+  .toc-list a:hover{ color:var(--coral-ink); }
+
+  /* ---------- chapters ---------- */
+  .chapter{
+    padding:64px 0;
+    border-bottom:1px solid var(--rule);
+  }
+  .chapter-head{
+    display:flex;
+    align-items:baseline;
+    gap:18px;
+    margin-bottom:26px;
+  }
+  .chapter-num{
+    font-family:var(--font-display);
+    font-size:1.05rem;
+    color:var(--coral-ink);
+    font-weight:600;
+    white-space:nowrap;
+  }
+  h2.chapter-title{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:clamp(1.5rem, 2.6vw, 2rem);
+    margin:0;
+    line-height:1.2;
+  }
+  .chapter p{ color:var(--ink); text-align:justify; text-justify:inter-word; }
+  .chapter p + p{ margin-top:1.05em; }
+  .hero-sub{ text-align:justify; text-justify:inter-word; }
+  .partner p{ text-align:justify; text-justify:inter-word; }
+  .proof-line{ text-align:justify; text-justify:inter-word; }
+  .closing p{ text-align:justify; text-justify:inter-word; }
+
+  .pullquote{
+    font-family:var(--font-display);
+    font-style:italic;
+    font-size:1.5rem;
+    line-height:1.4;
+    color:var(--coral-ink);
+    max-width:600px;
+    margin:34px 0;
+    padding-left:22px;
+    border-left:3px solid var(--coral);
+  }
+
+  /* ---------- partner list (chapter 3) ---------- */
+  .partners{
+    list-style:none;
+    margin:34px 0 0;
+    padding:0;
+    display:grid;
+    gap:2px;
+  }
+  .partner{
+    padding:26px 26px 26px 26px;
+    border-left:4px solid var(--accent, var(--coral));
+    background:var(--paper-raised);
+  }
+  .partner:nth-child(1){ --accent:var(--coral); }
+  .partner:nth-child(2){ --accent:var(--leaf); }
+  .partner:nth-child(3){ --accent:var(--gold); }
+  .partner:nth-child(4){ --accent:var(--navy); }
+  .partner-for{
+    font-family:var(--font-body);
+    font-weight:700;
+    font-size:0.82rem;
+    text-transform:none;
+    letter-spacing:0.01em;
+    color:var(--accent);
+    margin:0 0 6px;
+  }
+  .partner h3{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:1.28rem;
+    margin:0 0 10px;
+  }
+  .partner p{ margin:0; color:var(--ink-soft); max-width:64ch; }
+
+  /* ---------- chapter 4 proof ---------- */
+  .proof-line{
+    font-size:1.05rem;
+    max-width:66ch;
+  }
+  .proof-line + .proof-line{ margin-top:1.05em; }
+
+  /* ---------- steps (chapter 5 - a real sequence) ---------- */
+  .steps{
+    list-style:none;
+    margin:34px 0 0;
+    padding:0;
+    max-width:620px;
+  }
+  .step{
+    display:grid;
+    grid-template-columns:40px 1fr;
+    gap:18px;
+    position:relative;
+    padding-bottom:34px;
+  }
+  .step:last-child{ padding-bottom:0; }
+  .step::before{
+    content:&quot;&quot;;
+    position:absolute;
+    left:19px; top:40px; bottom:0;
+    width:1px;
+    background:var(--rule);
+  }
+  .step:last-child::before{ display:none; }
+  .step-num{
+    width:40px; height:40px;
+    border-radius:50%;
+    border:1.5px solid var(--ink);
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--font-display);
+    font-weight:600;
+    flex:none;
+    background:var(--paper);
+  }
+  .step h3{
+    font-family:var(--font-body);
+    font-weight:700;
+    font-size:1.06rem;
+    margin:6px 0 6px;
+  }
+  .step p{ margin:0; color:var(--ink-soft); }
+
+  /* ---------- closing CTA (back cover) ---------- */
+  .closing{
+    background:var(--coral);
+    color:var(--on-coral);
+    padding:72px 0 60px;
+  }
+  .closing h2{
+    font-family:var(--font-display);
+    font-weight:600;
+    font-size:clamp(1.7rem, 3.4vw, 2.5rem);
+    max-width:20ch;
+    margin:0 0 18px;
+    line-height:1.18;
+  }
+  .closing p{
+    max-width:58ch;
+    font-size:1.08rem;
+    opacity:0.92;
+    margin:0 0 30px;
+  }
+  .contact-list{
+    list-style:none;
+    margin:34px 0 0;
+    padding:24px 0 0;
+    border-top:1px solid color-mix(in srgb, var(--on-coral) 35%, transparent);
+    display:grid;
+    gap:10px;
+    max-width:520px;
+  }
+  .contact-list li{ display:flex; gap:10px; font-size:0.98rem; }
+  .contact-list .label{ opacity:0.75; min-width:9em; }
+  .contact-list a{ text-decoration:underline; }
+
+  /* ---------- footer ---------- */
+  footer{
+    padding:30px 0 60px;
+    color:var(--ink-soft);
+    font-size:0.86rem;
+  }
+  footer p{ margin:0.3em 0; }
+
+  @keyframes rise{
+    from{ opacity:0; transform:translateY(10px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
+  .hero-grid &gt; *{ animation:rise 0.7s ease both; }
+  .hero-grid &gt; *:nth-child(2){ animation-delay:0.08s; }
+&lt;/style&gt;
+&lt;style&gt;
+body{font-size:16px}h1,h2,h3,.headline,.brandmark{font-family:var(--font-display)}
+h1.headline{font-size:clamp(2.2rem,4.5vw,3.4rem);font-weight:800;letter-spacing:-.035em;line-height:1.06}
+h2.chapter-title,h2.section-title,.closing h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;letter-spacing:-.025em;line-height:1.12}
+.partner h3,.step h3,.tdesc h3,.toc-title{font:700 1.15rem/1.25 var(--font-display);letter-spacing:-.015em}
+.brandmark{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}.pullquote{font-size:1.4rem;font-weight:500;letter-spacing:-.015em}
+.pass-title{font-size:1.5rem;font-weight:700}.facts .f-num{font-size:1.4rem;font-weight:700}.scholar-box .big{font-weight:700}
+.hero-sub,.closing p,.proof-line,.tdesc p,.contact-list li{font-size:1rem}
+.hero-fact,.pass-field,.tbd-box,.f-label,.topbar .btn,.pullquote cite,footer{font-size:.875rem}
+.kicker,.eyebrow{font-size:.875rem;font-family:var(--font-body);font-weight:600}.partner-for,.pass-kicker,.pass-title small{font-size:.75rem}
+em{font-style:normal}h1 em,h2 em,.headline em{font-style:normal}
+&lt;/style&gt;&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div class=&quot;topbar&quot;&gt;
+  &lt;div class=&quot;topbar-inner&quot;&gt;
+    &lt;div class=&quot;brandmark&quot;&gt;Umbalena &lt;span&gt;for Business&lt;/span&gt;&lt;/div&gt;
+    &lt;a class=&quot;btn btn-primary&quot; href=&quot;#lien-he&quot;&gt;Liên hệ hợp tác&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;header class=&quot;hero&quot;&gt;
+  &lt;div class=&quot;wrap hero-grid&quot;&gt;
+    &lt;div&gt;
+      &lt;p class=&quot;kicker&quot;&gt;Dành cho trường học, trung tâm Anh ngữ &amp;amp; đối tác giáo dục&lt;/p&gt;
+      &lt;h1 class=&quot;headline&quot;&gt;Một thư viện số, mở ra hàng nghìn giờ đọc - cho học sinh của bạn.&lt;/h1&gt;
+      &lt;p class=&quot;hero-sub&quot;&gt;Umbalena mời các trường mầm non, tiểu học, trung tâm ngoại ngữ và tổ chức giáo dục cùng đồng hành, mang thư viện số hàng đầu Việt Nam đến với từng lớp học, từng học sinh.&lt;/p&gt;
+      &lt;div class=&quot;hero-ctas&quot;&gt;
+        &lt;a class=&quot;btn btn-primary&quot; href=&quot;#lien-he&quot;&gt;Trở thành đối tác&lt;/a&gt;
+        &lt;a class=&quot;btn btn-ghost&quot; href=&quot;#giai-phap&quot;&gt;Xem giải pháp theo từng đối tác&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;p class=&quot;hero-fact&quot;&gt;Hơn &lt;strong&gt;1.200 đầu sách&lt;/strong&gt; song ngữ Việt – Anh, &lt;strong&gt;10.000 bài tập&lt;/strong&gt; tương tác và sự tin dùng của hơn &lt;strong&gt;100.000 phụ huynh, học sinh&lt;/strong&gt; trên cả nước.&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;book-art&quot; aria-hidden=&quot;true&quot;&gt;
+      &lt;div class=&quot;spine&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;tag&quot;&gt;Umbalena - Thư viện số cho trẻ em Việt Nam&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;nav class=&quot;toc-section&quot; aria-label=&quot;Mục lục&quot;&gt;
+  &lt;div class=&quot;wrap&quot;&gt;
+    &lt;p class=&quot;toc-title&quot;&gt;Mục lục&lt;/p&gt;
+    &lt;ul class=&quot;toc-list&quot;&gt;
+      &lt;li&gt;&lt;span class=&quot;toc-num&quot;&gt;1.&lt;/span&gt;&lt;a href=&quot;#tran-tro&quot;&gt;Điều trăn trở của người làm giáo dục&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;toc-num&quot;&gt;2.&lt;/span&gt;&lt;a href=&quot;#gioi-thieu&quot;&gt;Umbalena - Thư viện số hàng đầu cho trẻ em Việt Nam&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;toc-num&quot;&gt;3.&lt;/span&gt;&lt;a href=&quot;#giai-phap&quot;&gt;Giải pháp riêng cho từng đối tác&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;toc-num&quot;&gt;4.&lt;/span&gt;&lt;a href=&quot;#vi-sao&quot;&gt;Vì sao chọn đồng hành cùng Umbalena&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;toc-num&quot;&gt;5.&lt;/span&gt;&lt;a href=&quot;#quy-trinh&quot;&gt;Bốn bước để trở thành đối tác&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;toc-num&quot;&gt;-&lt;/span&gt;&lt;a href=&quot;#lien-he&quot;&gt;Lời mời hợp tác&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/nav&gt;
+
+&lt;section class=&quot;chapter&quot; id=&quot;tran-tro&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot;&gt;
+    &lt;div class=&quot;chapter-head&quot;&gt;
+      &lt;span class=&quot;chapter-num&quot;&gt;Chương 1&lt;/span&gt;
+      &lt;h2 class=&quot;chapter-title&quot;&gt;Điều trăn trở của người làm giáo dục&lt;/h2&gt;
+    &lt;/div&gt;
+    &lt;p&gt;Mỗi ngày, các thầy cô và người quản lý trung tâm đều đối mặt với cùng một câu hỏi: làm sao để học sinh đọc nhiều hơn, học hiệu quả hơn, mà nhà trường vẫn kiểm soát được chất lượng nội dung? Tủ sách vật lý có giới hạn về số lượng đầu sách và khó cập nhật thường xuyên. Phụ huynh thiếu công cụ đồng hành cùng con tự học ở nhà. Còn các trung tâm Anh ngữ luôn cần thêm học liệu song ngữ để học viên luyện tập ngoài giờ lên lớp - mà không phải nguồn nào cũng đáng tin cậy về mặt sư phạm.&lt;/p&gt;
+    &lt;p&gt;Đó là lý do Umbalena ra đời: không chỉ như một ứng dụng đọc sách cho trẻ em, mà như một người bạn đồng hành của các đơn vị giáo dục.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;chapter&quot; id=&quot;gioi-thieu&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot;&gt;
+    &lt;div class=&quot;chapter-head&quot;&gt;
+      &lt;span class=&quot;chapter-num&quot;&gt;Chương 2&lt;/span&gt;
+      &lt;h2 class=&quot;chapter-title&quot;&gt;Umbalena - Thư viện số hàng đầu cho trẻ em Việt Nam&lt;/h2&gt;
+    &lt;/div&gt;
+    &lt;p&gt;Umbalena là thư viện số học tập dành cho trẻ em Việt Nam, với hơn 1.200 đầu sách song ngữ Việt – Anh trải rộng trên 70 chủ đề, được cập nhật đều đặn mỗi tuần. Đi kèm là kho hơn 10.000 bài tập tương tác bổ trợ Toán, Tiếng Việt, Tiếng Anh và Khoa học cho bậc Mầm non và Tiểu học, được biên soạn và thẩm định bởi các Giáo sư, Phó Giáo sư, Tiến sĩ đến từ những trường đại học lớn và Viện Khoa học Giáo dục Việt Nam.&lt;/p&gt;
+    &lt;p&gt;Ngoài sách và bài tập, Umbalena còn có video kể chuyện, flashcard tương tác, worksheet và trò chơi bổ trợ - cùng hệ thống chấm điểm, xếp hạng tự động giúp học sinh tự theo dõi tiến bộ của mình, giảm bớt gánh nặng kèm cặp cho giáo viên và phụ huynh.&lt;/p&gt;
+    &lt;p class=&quot;pullquote&quot;&gt;&quot;Vì một thế hệ trẻ Việt ham đọc.&quot;&lt;/p&gt;
+    &lt;p&gt;Đó là sứ mệnh mà hơn 100.000 phụ huynh và học sinh trên cả nước đang cùng Umbalena theo đuổi mỗi ngày.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;chapter&quot; id=&quot;giai-phap&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot; style=&quot;max-width:760px;&quot;&gt;
+    &lt;div class=&quot;chapter-head&quot;&gt;
+      &lt;span class=&quot;chapter-num&quot;&gt;Chương 3&lt;/span&gt;
+      &lt;h2 class=&quot;chapter-title&quot;&gt;Giải pháp riêng cho từng đối tác&lt;/h2&gt;
+    &lt;/div&gt;
+    &lt;p&gt;Mỗi đơn vị có một nhu cầu khác nhau. Umbalena xây dựng cách hợp tác phù hợp với từng nhóm đối tác giáo dục.&lt;/p&gt;
+
+    &lt;ul class=&quot;partners&quot;&gt;
+      &lt;li class=&quot;partner&quot;&gt;
+        &lt;p class=&quot;partner-for&quot;&gt;Trường mầm non &amp;amp; tiểu học&lt;/p&gt;
+        &lt;h3&gt;Umbalena School - Thư viện số tích hợp cùng nhà trường&lt;/h3&gt;
+        &lt;p&gt;Umbalena School quy tụ sách tham khảo theo từng môn học và sách đọc mở rộng song ngữ, được kết nối trực tiếp với hệ thống quản lý học tập. Tương tác giữa Học sinh – Giáo viên – Gia đình – Nhà trường nhờ đó được tăng cường theo bốn chiều: giáo viên giao bài và theo dõi tiến độ đọc, phụ huynh nắm được quá trình học tập của con ngay trên một nền tảng. Umbalena đã đồng hành cùng nhiều trường mầm non, tiểu học và trường quốc tế trong hoạt động giảng dạy hàng ngày, cũng như tại các ngày hội giáo dục như MIS Innovation Day.&lt;/p&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;partner&quot;&gt;
+        &lt;p class=&quot;partner-for&quot;&gt;Trung tâm Anh ngữ &amp;amp; tổ chức dạy ngôn ngữ&lt;/p&gt;
+        &lt;h3&gt;Học liệu song ngữ cho giờ tự luyện&lt;/h3&gt;
+        &lt;p&gt;Kho sách song ngữ phong phú của Umbalena là nguồn học liệu bổ trợ lý tưởng cho các trung tâm Anh ngữ, giúp học viên luyện đọc và mở rộng vốn từ ngoài giờ lên lớp. Năm 2021, Umbalena đã trở thành Đối tác chiến lược của trường ngôn ngữ trực tuyến &quot;Yêu Tiếng Việt&quot; - đơn vị đang giảng dạy tiếng Việt cho trẻ em tại hơn 30 quốc gia - để cùng đưa học liệu chất lượng đến với cộng đồng học viên trên khắp thế giới.&lt;/p&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;partner&quot;&gt;
+        &lt;p class=&quot;partner-for&quot;&gt;Nhà bán lẻ &amp;amp; đại lý phân phối&lt;/p&gt;
+        &lt;h3&gt;Đồng hành cùng kênh bán lẻ uy tín&lt;/h3&gt;
+        &lt;p&gt;Umbalena hiện đã có mặt chính thức trên hệ thống Thế Giới Di Động và Điện Máy Xanh, giúp hàng triệu khách hàng dễ dàng tiếp cận tài khoản Umbalena ngay tại cửa hàng gần nhất - một mô hình hợp tác phân phối mà Umbalena sẵn sàng mở rộng cùng các đối tác bán lẻ khác.&lt;/p&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;partner&quot;&gt;
+        &lt;p class=&quot;partner-for&quot;&gt;Doanh nghiệp &amp;amp; tổ chức giáo dục cộng đồng&lt;/p&gt;
+        &lt;h3&gt;Lan tỏa văn hóa đọc như một phần trách nhiệm xã hội&lt;/h3&gt;
+        &lt;p&gt;Umbalena từng đồng hành cùng UNICEF trong việc ứng dụng công nghệ vào giáo dục mầm non và trung học cơ sở, cũng như hợp tác cùng Omo trong dự án &quot;Tủ sách Lấm bẩn Làm điều hay&quot; - chung tay mang sách đến gần hơn với trẻ em Việt Nam. Đây là mô hình mở, phù hợp với các doanh nghiệp muốn đầu tư vào giáo dục cho cộng đồng hoặc cho chính con em nhân viên.&lt;/p&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;chapter&quot; id=&quot;vi-sao&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot;&gt;
+    &lt;div class=&quot;chapter-head&quot;&gt;
+      &lt;span class=&quot;chapter-num&quot;&gt;Chương 4&lt;/span&gt;
+      &lt;h2 class=&quot;chapter-title&quot;&gt;Vì sao chọn đồng hành cùng Umbalena&lt;/h2&gt;
+    &lt;/div&gt;
+    &lt;p class=&quot;proof-line&quot;&gt;Từ khi thành lập đầu năm 2020, Umbalena đã giành giải Nhất Startup Wheel - cuộc thi khởi nghiệp quy tụ gần 2.000 startup từ 20 quốc gia và 5 châu lục - cùng giải Tiên phong tại cuộc thi Phụ nữ khởi nghiệp cấp quốc gia do Trung ương Hội Liên hiệp Phụ nữ Việt Nam tổ chức. Đội ngũ sáng lập cũng từng được mời chia sẻ hành trình khởi nghiệp tại hội thảo cấp quốc gia trong khuôn khổ Techfest Vietnam.&lt;/p&gt;
+    &lt;p class=&quot;proof-line&quot;&gt;Những cột mốc ấy, cùng sự tin tưởng của hơn 100.000 phụ huynh và học sinh, các đối tác chiến lược như &quot;Yêu Tiếng Việt&quot;, sự hiện diện tại Thế Giới Di Động, và hành trình đồng hành cùng nhiều trường mầm non, tiểu học, trường quốc tế - là lời khẳng định rằng Umbalena không chỉ là một ứng dụng, mà là một đối tác giáo dục đáng tin cậy.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;chapter&quot; id=&quot;quy-trinh&quot; style=&quot;border-bottom:none;&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot;&gt;
+    &lt;div class=&quot;chapter-head&quot;&gt;
+      &lt;span class=&quot;chapter-num&quot;&gt;Chương 5&lt;/span&gt;
+      &lt;h2 class=&quot;chapter-title&quot;&gt;Bốn bước để trở thành đối tác&lt;/h2&gt;
+    &lt;/div&gt;
+    &lt;ol class=&quot;steps&quot;&gt;
+      &lt;li class=&quot;step&quot;&gt;
+        &lt;span class=&quot;step-num&quot;&gt;1&lt;/span&gt;
+        &lt;div&gt;
+          &lt;h3&gt;Kết nối&lt;/h3&gt;
+          &lt;p&gt;Để lại thông tin đơn vị hoặc gọi trực tiếp hotline 0935 698 229.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;step&quot;&gt;
+        &lt;span class=&quot;step-num&quot;&gt;2&lt;/span&gt;
+        &lt;div&gt;
+          &lt;h3&gt;Tư vấn giải pháp&lt;/h3&gt;
+          &lt;p&gt;Đội ngũ Umbalena tìm hiểu nhu cầu thực tế của trường hoặc trung tâm, để đề xuất gói học liệu và tính năng phù hợp.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;step&quot;&gt;
+        &lt;span class=&quot;step-num&quot;&gt;3&lt;/span&gt;
+        &lt;div&gt;
+          &lt;h3&gt;Triển khai &amp;amp; đào tạo&lt;/h3&gt;
+          &lt;p&gt;Cấp tài khoản cho giáo viên, quản trị viên và hướng dẫn sử dụng chi tiết.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;step&quot;&gt;
+        &lt;span class=&quot;step-num&quot;&gt;4&lt;/span&gt;
+        &lt;div&gt;
+          &lt;h3&gt;Đồng hành lâu dài&lt;/h3&gt;
+          &lt;p&gt;Cập nhật học liệu định kỳ, hỗ trợ kỹ thuật xuyên suốt quá trình sử dụng.&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;closing&quot; id=&quot;lien-he&quot;&gt;
+  &lt;div class=&quot;wrap&quot;&gt;
+    &lt;h2&gt;Cùng Umbalena viết tiếp câu chuyện đọc sách cho trẻ em Việt Nam.&lt;/h2&gt;
+    &lt;p&gt;Thói quen đọc tốt nhất được nuôi dưỡng khi nhà trường, trung tâm và gia đình cùng đồng hành. Nếu đơn vị của bạn đang tìm một thư viện số đáng tin cậy để bổ trợ chương trình giảng dạy, hãy để Umbalena đồng hành cùng bạn.&lt;/p&gt;
+    &lt;a class=&quot;btn btn-on-coral&quot; href=&quot;https://school.umbalena.vn/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Tìm hiểu giải pháp cho trường học&lt;/a&gt;
+    &lt;ul class=&quot;contact-list&quot;&gt;
+      &lt;li&gt;&lt;span class=&quot;label&quot;&gt;Hotline hợp tác&lt;/span&gt;&lt;span&gt;0935 698 229&lt;/span&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;label&quot;&gt;Website&lt;/span&gt;&lt;a href=&quot;https://umbalena.vn/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;umbalena.vn&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;label&quot;&gt;Dành cho trường học&lt;/span&gt;&lt;a href=&quot;https://school.umbalena.vn/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;school.umbalena.vn&lt;/a&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;footer&gt;
+  &lt;div class=&quot;wrap&quot;&gt;
+    &lt;p&gt;Umbalena - Thư viện số học tập hàng đầu cho trẻ em Việt Nam.&lt;/p&gt;
+    &lt;p&gt;Công ty TNHH Công Nghệ VOOC · Số 119 Nại Nam, Phường Hòa Cường Bắc, Quận Hải Châu, TP. Đà Nẵng.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+" title="Umbalena for Business"></iframe></section><section class="page app" hidden="" id="p-b2b-apu-auv"><div class="wrap app-bar"><a class="back" data-i="bkb" data-sub="b2b" href="#long-form">← Long-form Content · B2B</a><span class="app-tag" data-i="lp">Landing page · mock project</span></div><iframe class="app-frame" sandbox="allow-popups allow-popups-to-escape-sandbox" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;vi&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;APU &amp; AUV for Business - Ngày trải nghiệm APU-er / AUV-er &amp; học bổng đối tác&lt;/title&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.googleapis.com&quot;&gt;
+&lt;link rel=&quot;preconnect&quot; href=&quot;https://fonts.gstatic.com&quot; crossorigin&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+  :root{
+    --paper:#EAF3FA;
+    --paper-raised:#DCEAF6;
+    --ink:#0a1626;
+    --ink-soft:#3f5068;
+    --rule:#c6d8ea;
+    --crimson:#0045a4;
+    --crimson-ink:#003178;
+    --gold:#6fa3ee;
+    --blue:#2f7de1;
+    --on-crimson:#ffffff;
+    --font-display:'Bricolage Grotesque','Be Vietnam Pro',system-ui,sans-serif;
+    --font-body:'Be Vietnam Pro',system-ui,sans-serif;
+  }
+  :root:not([data-theme=&quot;light&quot;]){
+    @media (prefers-color-scheme: dark){
+      --paper:#06101e;
+      --paper-raised:#0d1b30;
+      --ink:#EAF3FA;
+      --ink-soft:#9db4cf;
+      --rule:#1f3556;
+      --crimson:#5E9BFF;
+      --crimson-ink:#9cc8ff;
+      --gold:#a9c8f5;
+      --blue:#7FA6D9;
+      --on-crimson:#06101e;
+    }
+  }
+  :root[data-theme=&quot;dark&quot;]{
+    --paper:#06101e;
+    --paper-raised:#0d1b30;
+    --ink:#EAF3FA;
+    --ink-soft:#9db4cf;
+    --rule:#1f3556;
+    --crimson:#5E9BFF;
+    --crimson-ink:#9cc8ff;
+    --gold:#a9c8f5;
+    --blue:#7FA6D9;
+    --on-crimson:#06101e;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation-duration:0.01ms !important; transition-duration:0.01ms !important;} }
+
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--font-body); font-size:16px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  .wrap{ max-width:1100px; margin:0 auto; padding:0 28px; }
+  .prose{ max-width:700px; }
+
+  /* top bar */
+  .topbar{ position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter:blur(8px); border-bottom:1px solid var(--rule); }
+  .topbar-inner{ max-width:1100px; margin:0 auto; padding:14px 28px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+  .brandmark{ font-family:var(--font-display); font-weight:400; font-size:1.05rem; }
+  .brandmark span{ color:var(--crimson-ink); }
+  .topbar .btn{ font-size:0.9rem; padding:9px 18px; }
+
+  .btn{ display:inline-block; font-family:var(--font-body); font-weight:700; font-size:1rem; padding:13px 26px; border-radius:2px; text-decoration:none; border:1.5px solid transparent; cursor:pointer; }
+  .btn-primary{ background:var(--crimson); color:var(--on-crimson); }
+  .btn-ghost{ background:transparent; border-color:var(--ink); color:var(--ink); }
+  .btn-on-crimson{ background:var(--on-crimson); color:var(--crimson-ink); }
+
+  /* hero */
+  .hero{ padding:72px 0 60px; border-bottom:1px solid var(--rule); }
+  .hero-grid{ display:grid; grid-template-columns:1.3fr 0.95fr; gap:56px; align-items:center; }
+  .eyebrow{ font-size:0.98rem; color:var(--ink-soft); margin:0 0 14px; }
+  h1.headline{ font-family:var(--font-display); font-weight:400; font-size:clamp(2rem, 4vw, 3.2rem); line-height:1.16; letter-spacing:-0.005em; margin:0 0 20px; }
+  .hero-sub{ font-size:1.1rem; color:var(--ink-soft); max-width:56ch; margin:0 0 28px; text-align:justify; text-justify:inter-word; }
+  .hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; margin-bottom:26px; }
+  .hero-fact{ font-size:0.96rem; color:var(--ink-soft); max-width:58ch; padding-top:16px; border-top:1px solid var(--rule); }
+  .hero-fact strong{ color:var(--ink); font-weight:700; }
+
+  /* visitor pass card */
+  .pass{
+    background:var(--paper-raised); border:1px solid var(--rule); border-radius:6px;
+    padding:26px 26px 22px; position:relative;
+  }
+  .pass-top{ display:flex; justify-content:space-between; align-items:baseline; margin-bottom:18px; }
+  .pass-kicker{ font-size:0.78rem; letter-spacing:0.06em; color:var(--ink-soft); }
+  .pass-mark{ font-family:var(--font-display); color:var(--crimson-ink); font-size:1rem; }
+  .pass-title{ font-family:var(--font-display); font-size:1.5rem; line-height:1.25; margin:0 0 4px; }
+  .pass-title small{ display:block; font-family:var(--font-body); font-weight:600; font-size:0.82rem; color:var(--ink-soft); margin-top:4px; }
+  .pass-divider{ border:none; border-top:1px dashed var(--rule); margin:18px 0; }
+  .pass-field{ display:flex; justify-content:space-between; gap:10px; font-size:0.92rem; padding:7px 0; }
+  .pass-field .k{ color:var(--ink-soft); }
+  .pass-field .v{ font-weight:600; }
+  .pass-tbd{ color:var(--crimson-ink); font-style:italic; font-weight:600; }
+  @media (max-width:820px){
+    .hero-grid{ grid-template-columns:1fr; }
+    .pass{ max-width:340px; margin:0 auto; }
+  }
+
+  /* generic section */
+  .section{ padding:60px 0; border-bottom:1px solid var(--rule); }
+  .section:last-of-type{ border-bottom:none; }
+  h2.section-title{ font-family:var(--font-display); font-weight:400; font-size:clamp(1.5rem, 2.6vw, 2rem); margin:0 0 24px; line-height:1.22; }
+  .section p{ color:var(--ink); text-align:justify; text-justify:inter-word; }
+  .section p + p{ margin-top:1.05em; }
+
+  .pullquote{
+    font-family:var(--font-display); font-size:1.35rem; line-height:1.45; color:var(--crimson-ink);
+    max-width:620px; margin:30px 0; padding-left:22px; border-left:3px solid var(--crimson);
+  }
+  .pullquote cite{ display:block; font-style:normal; font-family:var(--font-body); font-size:0.85rem; color:var(--ink-soft); margin-top:10px; }
+
+  /* fact grid */
+  .facts{ list-style:none; margin:32px 0 0; padding:0; display:grid; grid-template-columns:repeat(2,1fr); gap:2px; max-width:760px; }
+  .facts li{ background:var(--paper-raised); padding:20px 22px; border-left:3px solid var(--gold); }
+  .facts .f-num{ font-family:var(--font-display); font-size:1.3rem; display:block; margin-bottom:4px; }
+  .facts .f-label{ font-size:0.92rem; color:var(--ink-soft); }
+  @media (max-width:640px){ .facts{ grid-template-columns:1fr; } }
+
+  /* timetable */
+  .timetable{ list-style:none; margin:32px 0 0; padding:0; max-width:680px; }
+  .trow{ display:grid; grid-template-columns:110px 1fr; gap:20px; padding:18px 0; border-bottom:1px solid var(--rule); }
+  .trow:last-child{ border-bottom:none; }
+  .ttime{ font-family:var(--font-body); font-weight:700; font-variant-numeric:tabular-nums; color:var(--crimson-ink); }
+  .tdesc h3{ margin:0 0 4px; font-size:1.02rem; font-weight:700; }
+  .tdesc p{ margin:0; color:var(--ink-soft); font-size:0.96rem; }
+
+  .tbd-box{
+    margin-top:26px; padding:16px 18px; border:1.5px dashed var(--crimson); border-radius:4px;
+    font-size:0.92rem; color:var(--crimson-ink); max-width:680px; background:color-mix(in srgb, var(--crimson) 6%, transparent);
+  }
+  .tbd-box strong{ display:block; margin-bottom:4px; }
+
+  /* scholarship highlight */
+  .scholar-box{
+    margin-top:30px; padding:30px; background:var(--paper-raised); border:1px solid var(--rule); border-radius:6px; max-width:700px;
+  }
+  .scholar-box .big{ font-family:var(--font-display); font-size:2rem; color:var(--crimson-ink); display:block; margin-bottom:6px; }
+
+  /* proof list */
+  .proof-list{ list-style:none; margin:30px 0 0; padding:0; max-width:700px; }
+  .proof-list li{ padding:12px 0; border-bottom:1px dotted var(--rule); }
+  .proof-list li:last-child{ border-bottom:none; }
+
+  /* steps */
+  .steps{ list-style:none; margin:32px 0 0; padding:0; max-width:640px; }
+  .step{ display:grid; grid-template-columns:40px 1fr; gap:18px; position:relative; padding-bottom:32px; }
+  .step:last-child{ padding-bottom:0; }
+  .step::before{ content:&quot;&quot;; position:absolute; left:19px; top:40px; bottom:0; width:1px; background:var(--rule); }
+  .step:last-child::before{ display:none; }
+  .step-num{ width:40px; height:40px; border-radius:50%; border:1.5px solid var(--ink); display:flex; align-items:center; justify-content:center; font-family:var(--font-display); flex:none; background:var(--paper); }
+  .step h3{ font-weight:700; font-size:1.04rem; margin:6px 0 6px; }
+  .step p{ margin:0; color:var(--ink-soft); }
+
+  /* closing */
+  .closing{ background:var(--crimson); color:var(--on-crimson); padding:70px 0 56px; }
+  .closing h2{ font-family:var(--font-display); font-weight:400; font-size:clamp(1.6rem,3.2vw,2.3rem); max-width:22ch; margin:0 0 16px; line-height:1.2; }
+  .closing p{ max-width:58ch; font-size:1.06rem; opacity:0.92; margin:0 0 28px; text-align:justify; text-justify:inter-word; }
+  .contact-list{ list-style:none; margin:32px 0 0; padding:22px 0 0; border-top:1px solid color-mix(in srgb, var(--on-crimson) 35%, transparent); display:grid; gap:10px; max-width:520px; }
+  .contact-list li{ display:flex; gap:10px; font-size:0.97rem; }
+  .contact-list .label{ opacity:0.75; min-width:10em; }
+  .contact-list a{ text-decoration:underline; }
+  .contact-list .tbd{ font-style:italic; opacity:0.85; }
+
+  footer{ padding:28px 0 56px; color:var(--ink-soft); font-size:0.85rem; }
+  footer p{ margin:0.3em 0; }
+
+  @keyframes rise{ from{opacity:0; transform:translateY(10px);} to{opacity:1; transform:translateY(0);} }
+  .hero-grid &gt; *{ animation:rise 0.7s ease both; }
+  .hero-grid &gt; *:nth-child(2){ animation-delay:0.08s; }
+&lt;/style&gt;
+&lt;style&gt;
+body{font-size:16px}h1,h2,h3,.headline,.brandmark{font-family:var(--font-display)}
+h1.headline{font-size:clamp(2.2rem,4.5vw,3.4rem);font-weight:800;letter-spacing:-.035em;line-height:1.06}
+h2.chapter-title,h2.section-title,.closing h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;letter-spacing:-.025em;line-height:1.12}
+.partner h3,.step h3,.tdesc h3,.toc-title{font:700 1.15rem/1.25 var(--font-display);letter-spacing:-.015em}
+.brandmark{font-size:1.15rem;font-weight:700;letter-spacing:-.01em}.pullquote{font-size:1.4rem;font-weight:500;letter-spacing:-.015em}
+.pass-title{font-size:1.5rem;font-weight:700}.facts .f-num{font-size:1.4rem;font-weight:700}.scholar-box .big{font-weight:700}
+.hero-sub,.closing p,.proof-line,.tdesc p,.contact-list li{font-size:1rem}
+.hero-fact,.pass-field,.tbd-box,.f-label,.topbar .btn,.pullquote cite,footer{font-size:.875rem}
+.kicker,.eyebrow{font-size:.875rem;font-family:var(--font-body);font-weight:600}.partner-for,.pass-kicker,.pass-title small{font-size:.75rem}
+em{font-style:normal}h1 em,h2 em,.headline em{font-style:normal}
+&lt;/style&gt;&lt;/head&gt;
+&lt;body&gt;
+
+&lt;div class=&quot;topbar&quot;&gt;
+  &lt;div class=&quot;topbar-inner&quot;&gt;
+    &lt;div class=&quot;brandmark&quot;&gt;APU &lt;span&gt;&amp;amp; AUV&lt;/span&gt; for Business&lt;/div&gt;
+    &lt;a class=&quot;btn btn-primary&quot; href=&quot;#dang-ky&quot;&gt;Đăng ký hợp tác&lt;/a&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;header class=&quot;hero&quot;&gt;
+  &lt;div class=&quot;wrap hero-grid&quot;&gt;
+    &lt;div&gt;
+      &lt;p class=&quot;eyebrow&quot;&gt;Dành cho trường THPT, trung tâm Anh ngữ &amp;amp; tổ chức giáo dục&lt;/p&gt;
+      &lt;h1 class=&quot;headline&quot;&gt;Một ngày làm APU-er, một ngày làm AUV-er - cho học sinh của bạn.&lt;/h1&gt;
+      &lt;p class=&quot;hero-sub&quot;&gt;Tập đoàn Phát triển Giáo dục APU mời các trường học, trung tâm tiếng Anh và tổ chức giáo dục cùng đưa học sinh đến trải nghiệm &quot;A Day as an APU-er&quot; và &quot;A Day as an AUV-er&quot; - một ngày học thực thụ trong môi trường giáo dục chuẩn Hoa Kỳ, đi kèm cơ hội học bổng giá trị.&lt;/p&gt;
+      &lt;div class=&quot;hero-ctas&quot;&gt;
+        &lt;a class=&quot;btn btn-primary&quot; href=&quot;#dang-ky&quot;&gt;Đăng ký đưa học sinh tham gia&lt;/a&gt;
+        &lt;a class=&quot;btn btn-ghost&quot; href=&quot;#hoc-bong&quot;&gt;Tìm hiểu học bổng đối tác&lt;/a&gt;
+      &lt;/div&gt;
+      &lt;p class=&quot;hero-fact&quot;&gt;Hơn &lt;strong&gt;25 năm&lt;/strong&gt; đào tạo chuẩn Hoa Kỳ liên thông từ Mầm non đến Đại học, được kiểm định bởi &lt;strong&gt;Cognia™&lt;/strong&gt; và &lt;strong&gt;CIS&lt;/strong&gt;, cùng hơn &lt;strong&gt;30 triệu USD&lt;/strong&gt; học bổng đại học quốc tế trao cho học sinh tốt nghiệp trong năm 2026.&lt;/p&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;pass&quot; aria-hidden=&quot;true&quot;&gt;
+      &lt;div class=&quot;pass-top&quot;&gt;
+        &lt;span class=&quot;pass-kicker&quot;&gt;THẺ TRẢI NGHIỆM&lt;/span&gt;
+        &lt;span class=&quot;pass-mark&quot;&gt;APU · AUV&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;p class=&quot;pass-title&quot;&gt;A Day as an APU-er&lt;small&gt;hoặc &quot;A Day as an AUV-er&quot;&lt;/small&gt;&lt;/p&gt;
+      &lt;hr class=&quot;pass-divider&quot;&gt;
+      &lt;div class=&quot;pass-field&quot;&gt;&lt;span class=&quot;k&quot;&gt;Họ tên học sinh&lt;/span&gt;&lt;span class=&quot;v&quot;&gt;……………………&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&quot;pass-field&quot;&gt;&lt;span class=&quot;k&quot;&gt;Trường / Trung tâm&lt;/span&gt;&lt;span class=&quot;v&quot;&gt;……………………&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&quot;pass-field&quot;&gt;&lt;span class=&quot;k&quot;&gt;Ngày trải nghiệm&lt;/span&gt;&lt;span class=&quot;v pass-tbd&quot;&gt;Sẽ thông báo&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&quot;pass-field&quot;&gt;&lt;span class=&quot;k&quot;&gt;Địa điểm&lt;/span&gt;&lt;span class=&quot;v&quot;&gt;Campus APU &amp;amp; AUV, Đà Nẵng&lt;/span&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;section class=&quot;section&quot; id=&quot;vi-sao&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Vì sao nên đồng hành cùng APU &amp;amp; AUV&lt;/h2&gt;
+    &lt;p&gt;Nhiều trường học và trung tâm Anh ngữ mong muốn cho học sinh của mình một trải nghiệm thực tế về con đường du học, thay vì chỉ dừng lại ở những buổi tư vấn trên giấy. Nhưng để tổ chức một chuyến tham quan campus chuẩn quốc tế, kết nối với đội ngũ tuyển sinh uy tín và mở ra cơ hội học bổng thực sự cho học sinh - đó là điều không phải đơn vị nào cũng tự làm được.&lt;/p&gt;
+    &lt;p&gt;Đó là lý do APU &amp;amp; AUV mở cửa campus của mình. Không chỉ là một buổi tham quan, &quot;A Day as an APU-er&quot; và &quot;A Day as an AUV-er&quot; là một ngày học sinh của bạn được sống thật trong môi trường giáo dục chuẩn Hoa Kỳ - và đơn vị của bạn có thêm một điểm cộng thiết thực để mang đến cho phụ huynh, học sinh của mình.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;section&quot; id=&quot;gioi-thieu&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Tập đoàn Phát triển Giáo dục APU - Hệ thống giáo dục chuẩn Hoa Kỳ từ Mầm non đến Đại học&lt;/h2&gt;
+    &lt;p&gt;Tập đoàn Phát triển Giáo dục APU vận hành hai đơn vị: Trường Quốc tế Hoa Kỳ APU (bậc Mầm non đến lớp 12) và Trường Đại học Mỹ tại Việt Nam - AUV, cùng đặt tại Đà Nẵng. Trong hơn 25 năm, APU đã đồng hành cùng nhiều thế hệ gia đình Việt Nam trên hành trình tiếp cận nền giáo dục chuẩn Hoa Kỳ ngay tại Việt Nam.&lt;/p&gt;
+    &lt;p&gt;APU được kiểm định và công nhận bởi Cognia™ - một trong những tổ chức kiểm định giáo dục lớn nhất thế giới - và Hội đồng các trường Quốc tế (CIS), đồng thời là thành viên duy nhất tại Việt Nam của Viện Giáo dục Quốc tế Hoa Kỳ (IIE). Riêng chương trình Cầu nối Đại học (College Bridge Program), gồm Dual Enrollment Program và Global Freshman Academy, là chương trình độc quyền chỉ có tại APU, giúp học sinh tích lũy tín chỉ đại học ngay từ bậc phổ thông và hoàn thành chương trình Cử nhân tại Mỹ chỉ trong khoảng hai năm sau khi tốt nghiệp THPT.&lt;/p&gt;
+
+    &lt;ul class=&quot;facts&quot;&gt;
+      &lt;li&gt;&lt;span class=&quot;f-num&quot;&gt;100%&lt;/span&gt;&lt;span class=&quot;f-label&quot;&gt;học sinh tốt nghiệp APU nhận học bổng từ các trường đại học đối tác&lt;/span&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;f-num&quot;&gt;30tr USD&lt;/span&gt;&lt;span class=&quot;f-label&quot;&gt;học bổng đại học quốc tế trao cho học sinh tốt nghiệp năm 2026&lt;/span&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;f-num&quot;&gt;90%&lt;/span&gt;&lt;span class=&quot;f-label&quot;&gt;cựu học sinh, sinh viên đạt kết quả xuất sắc, có tên trong Dean's List ngay học kỳ đầu du học&lt;/span&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;f-num&quot;&gt;Top 10&lt;/span&gt;&lt;span class=&quot;f-label&quot;&gt;Thương hiệu mạnh quốc gia 2024, vinh danh tại Chương trình Doanh nhân Mừng Xuân&lt;/span&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;p class=&quot;pullquote&quot;&gt;
+      Với tài năng, sự nỗ lực bền bỉ và khát vọng vươn ra thế giới, các thế hệ học sinh APU &amp;amp; AUV sẽ tiếp tục vẽ nên một bức tranh tương lai rực rỡ.
+      &lt;cite&gt;Phỏng theo lời chia sẻ của TS. Trần Nguyễn Thy Bình, Chủ tịch Tập đoàn Phát triển Giáo dục APU&lt;/cite&gt;
+    &lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;section&quot; id=&quot;mot-ngay&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot; style=&quot;max-width:760px;&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Một ngày làm APU-er / AUV-er trông như thế nào&lt;/h2&gt;
+    &lt;p&gt;Học sinh từ trường hoặc trung tâm của bạn sẽ không chỉ tham quan campus, mà thực sự bước vào một ngày học tại APU (bậc phổ thông) hoặc AUV (bậc đại học) - gặp gỡ giảng viên, sinh viên hiện tại, và tìm hiểu trực tiếp lộ trình du học Mỹ không cần IELTS, SAT hay ACT.&lt;/p&gt;
+
+    &lt;ul class=&quot;timetable&quot;&gt;
+      &lt;li class=&quot;trow&quot;&gt;
+        &lt;span class=&quot;ttime&quot;&gt;Sáng&lt;/span&gt;
+        &lt;div class=&quot;tdesc&quot;&gt;&lt;h3&gt;Đón đoàn &amp;amp; giới thiệu tổng quan&lt;/h3&gt;&lt;p&gt;Giới thiệu về Tập đoàn Phát triển Giáo dục APU, mô hình đào tạo liên thông Mầm non – Đại học và lộ trình du học Mỹ.&lt;/p&gt;&lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;trow&quot;&gt;
+        &lt;span class=&quot;ttime&quot;&gt;Giữa buổi&lt;/span&gt;
+        &lt;div class=&quot;tdesc&quot;&gt;&lt;h3&gt;Tham quan campus APU &amp;amp; AUV&lt;/h3&gt;&lt;p&gt;Khám phá cơ sở vật chất, phòng học, không gian sinh hoạt theo chuẩn Hoa Kỳ.&lt;/p&gt;&lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;trow&quot;&gt;
+        &lt;span class=&quot;ttime&quot;&gt;Trưa&lt;/span&gt;
+        &lt;div class=&quot;tdesc&quot;&gt;&lt;h3&gt;Trải nghiệm một tiết học thực tế&lt;/h3&gt;&lt;p&gt;Dự giờ cùng học sinh, sinh viên APU-er / AUV-er; trò chuyện cùng giảng viên bản ngữ.&lt;/p&gt;&lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;trow&quot;&gt;
+        &lt;span class=&quot;ttime&quot;&gt;Chiều&lt;/span&gt;
+        &lt;div class=&quot;tdesc&quot;&gt;&lt;h3&gt;Tư vấn học bổng &amp;amp; lộ trình cá nhân hóa&lt;/h3&gt;&lt;p&gt;Đội ngũ tuyển sinh trao đổi trực tiếp với học sinh và đại diện đơn vị đối tác về học bổng và College Bridge Program.&lt;/p&gt;&lt;/div&gt;
+      &lt;/li&gt;
+    &lt;/ul&gt;
+
+    &lt;div class=&quot;tbd-box&quot;&gt;
+      &lt;strong&gt;Lịch trình cụ thể&lt;/strong&gt;
+      Khung giờ trên là ví dụ minh họa. Ngày giờ, địa điểm tập trung và số lượng học sinh tối đa cho mỗi đợt &quot;A Day as an APU-er / AUV-er&quot; sẽ được đội ngũ APU &amp;amp; AUV xác nhận trực tiếp với đơn vị đối tác khi đăng ký.
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;section&quot; id=&quot;hoc-bong&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot; style=&quot;max-width:760px;&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Học bổng dành cho học sinh đến từ đơn vị đối tác&lt;/h2&gt;
+    &lt;p&gt;Học sinh tốt nghiệp hệ thống APU đang được AUV xét học bổng linh hoạt, dao động từ 30% đến 100% học phí toàn khóa Cử nhân, tùy theo thành tích học tập - giúp các em hoàn thành chương trình đại học tại AUV rồi tiếp tục thẳng lên Thạc sĩ, Tiến sĩ tại các đại học Mỹ mà không cần nộp điểm GMAT/GRE.&lt;/p&gt;
+
+    &lt;div class=&quot;scholar-box&quot;&gt;
+      &lt;span class=&quot;big&quot;&gt;30% – 100%&lt;/span&gt;
+      Mức học bổng học phí đang áp dụng cho học sinh hệ thống APU khi vào AUV, xét theo thành tích học tập.
+    &lt;/div&gt;
+
+    &lt;div class=&quot;tbd-box&quot;&gt;
+      &lt;strong&gt;Ưu đãi riêng cho đối tác&lt;/strong&gt;
+      Mức học bổng và điều kiện xét duyệt dành riêng cho học sinh do đơn vị đối tác giới thiệu tham gia ngày trải nghiệm sẽ được đội ngũ tuyển sinh APU &amp;amp; AUV trao đổi cụ thể trong buổi tư vấn hợp tác.
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;section&quot; id=&quot;vi-sao-tin-tuong&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Vì sao chọn đồng hành cùng APU &amp;amp; AUV&lt;/h2&gt;
+    &lt;ul class=&quot;proof-list&quot;&gt;
+      &lt;li&gt;Hơn 25 năm đào tạo chương trình chuẩn Hoa Kỳ, được Bộ Giáo dục và Đào tạo cấp phép giảng dạy cho học sinh Việt Nam và quốc tế.&lt;/li&gt;
+      &lt;li&gt;Kiểm định bởi Cognia™ và Hội đồng các trường Quốc tế (CIS); thành viên duy nhất tại Việt Nam của Viện Giáo dục Quốc tế Hoa Kỳ (IIE).&lt;/li&gt;
+      &lt;li&gt;Vinh danh Top 10 Thương hiệu mạnh quốc gia tại Chương trình Doanh nhân, Doanh nghiệp Mừng Xuân 2024.&lt;/li&gt;
+      &lt;li&gt;AUV vừa ký kết Biên bản ghi nhớ hợp tác cùng Tecotec Group để đào tạo kỹ sư ngành bán dẫn - mở rộng cơ hội nghề nghiệp cho sinh viên trong lĩnh vực công nghệ cao.&lt;/li&gt;
+      &lt;li&gt;Cựu học sinh, sinh viên APU &amp;amp; AUV hiện là Thạc sĩ, Tiến sĩ, Nha sĩ, giảng viên đại học và nhà sáng lập doanh nghiệp tại Mỹ và nhiều quốc gia trên thế giới.&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;section&quot; id=&quot;quy-trinh&quot; style=&quot;border-bottom:none;&quot;&gt;
+  &lt;div class=&quot;wrap prose&quot;&gt;
+    &lt;h2 class=&quot;section-title&quot;&gt;Bốn bước để trường hoặc trung tâm của bạn tham gia&lt;/h2&gt;
+    &lt;ol class=&quot;steps&quot;&gt;
+      &lt;li class=&quot;step&quot;&gt;
+        &lt;span class=&quot;step-num&quot;&gt;1&lt;/span&gt;
+        &lt;div&gt;&lt;h3&gt;Kết nối&lt;/h3&gt;&lt;p&gt;Gửi thông tin đơn vị qua website apu.edu.vn hoặc auv.edu.vn để được đội ngũ hợp tác liên hệ.&lt;/p&gt;&lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;step&quot;&gt;
+        &lt;span class=&quot;step-num&quot;&gt;2&lt;/span&gt;
+        &lt;div&gt;&lt;h3&gt;Xác nhận đợt trải nghiệm&lt;/h3&gt;&lt;p&gt;Thống nhất ngày tham gia, số lượng học sinh và hình thức trải nghiệm phù hợp - &quot;A Day as an APU-er&quot; hoặc &quot;A Day as an AUV-er&quot;.&lt;/p&gt;&lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;step&quot;&gt;
+        &lt;span class=&quot;step-num&quot;&gt;3&lt;/span&gt;
+        &lt;div&gt;&lt;h3&gt;Tham gia ngày trải nghiệm&lt;/h3&gt;&lt;p&gt;Học sinh tham quan campus, dự giờ lớp học thực tế và giao lưu cùng học sinh, sinh viên APU-er / AUV-er.&lt;/p&gt;&lt;/div&gt;
+      &lt;/li&gt;
+      &lt;li class=&quot;step&quot;&gt;
+        &lt;span class=&quot;step-num&quot;&gt;4&lt;/span&gt;
+        &lt;div&gt;&lt;h3&gt;Nhận tư vấn học bổng&lt;/h3&gt;&lt;p&gt;Đội ngũ tuyển sinh trao đổi lộ trình học bổng và học tập dành riêng cho học sinh của đơn vị đối tác.&lt;/p&gt;&lt;/div&gt;
+      &lt;/li&gt;
+    &lt;/ol&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;closing&quot; id=&quot;dang-ky&quot;&gt;
+  &lt;div class=&quot;wrap&quot;&gt;
+    &lt;h2&gt;Mở ra một ngày trải nghiệm đáng nhớ cho học sinh của bạn.&lt;/h2&gt;
+    &lt;p&gt;Dù là trường THPT hay trung tâm Anh ngữ, APU &amp;amp; AUV luôn sẵn sàng đồng hành để học sinh của bạn có một ngày học thực thụ trong môi trường giáo dục chuẩn Hoa Kỳ - và một cơ hội học bổng thực sự để bước ra thế giới.&lt;/p&gt;
+    &lt;a class=&quot;btn btn-on-crimson&quot; href=&quot;https://apu.edu.vn/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;Tìm hiểu thêm tại apu.edu.vn&lt;/a&gt;
+    &lt;ul class=&quot;contact-list&quot;&gt;
+      &lt;li&gt;&lt;span class=&quot;label&quot;&gt;Trường quốc tế APU&lt;/span&gt;&lt;a href=&quot;https://apu.edu.vn/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;apu.edu.vn&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;label&quot;&gt;Đại học Mỹ tại VN - AUV&lt;/span&gt;&lt;a href=&quot;https://auv.edu.vn/&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;auv.edu.vn&lt;/a&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;label&quot;&gt;Hotline hợp tác&lt;/span&gt;&lt;span class=&quot;tbd&quot;&gt;Sẽ bổ sung&lt;/span&gt;&lt;/li&gt;
+      &lt;li&gt;&lt;span class=&quot;label&quot;&gt;Email hợp tác&lt;/span&gt;&lt;span class=&quot;tbd&quot;&gt;Sẽ bổ sung&lt;/span&gt;&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;footer&gt;
+  &lt;div class=&quot;wrap&quot;&gt;
+    &lt;p&gt;Tập đoàn Phát triển Giáo dục APU - Trường Quốc tế Hoa Kỳ APU &amp;amp; Trường Đại học Mỹ tại Việt Nam (AUV).&lt;/p&gt;
+    &lt;p&gt;Đà Nẵng, Việt Nam.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/footer&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+" title="APU &amp; AUV for Business"></iframe></section>
+<section class="page" hidden="" id="p-library"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">My career narratives</p><h1 data-i="lib">Document library</h1>
+<p class="sublede it"><span data-i="libd1">(Some marketing materials and shared experiences I put together myself</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-i="libd2"> coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>)</p>
+<div class="coming-soon"><span class="hex-dot"></span><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></div>
+<a class="next" href="#merchandise"><span data-i="next">Next</span><b>Merchandise →</b></a></div></section>
+<section class="page" hidden="" id="p-merchandise"><div class="wrap"><a class="back" data-i="back" href="#">← Contents</a><p class="kicker">My career narratives</p><h1 data-i="merch">Merchandise</h1>
+<p class="sublede it"><span class="soonx"><span data-i="soonx">Coming soon, promise!</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></span></p>
+<p class="subnote" data-i="mhow">Choose what you like, set the quantity, then head to checkout when you’re ready.</p>
+<div class="cartbar"><span><b id="cn">0</b> <span data-i="items">items</span> · <b id="ct">0₫</b></span><a class="btn-go" data-i="co" href="#checkout">Checkout →</a></div>
+<div class="shop" id="shop"></div></div></section>
+<section class="page" hidden="" id="p-checkout"><div class="wrap"><a class="back" data-i="backm" href="#merchandise">← Merchandise</a><p class="kicker">My career narratives</p><h1 data-i="coh">Checkout</h1>
+<p class="subnote" data-i="conote">No online payment yet: send an order request and I will reply to confirm the price and how to pay.</p>
+<div class="co-grid"><div id="colines"></div>
+<form id="coform" novalidate=""><label class="fld"><span data-i="fname">Full name</span><input name="n"/></label><label class="fld"><span data-i="fphone">Phone / Zalo</span><input name="p"/></label><label class="fld"><span data-i="femail">Email</span><input name="m"/></label><label class="fld"><span data-i="faddr">Delivery address</span><input name="a"/></label><label class="fld"><span data-i="fnote">Note</span><textarea name="t" rows="3"></textarea></label>
+<button class="btn-go" type="submit"><span data-i="send">Send order request</span></button><p class="msg" id="comsg" role="status"></p>
+<div hidden="" id="cobox"><p class="subnote" data-i="sent">If your email app did not open, copy this order and send it to ngothuuyen073@gmail.com.</p><textarea id="cotxt" readonly="" rows="9"></textarea><button class="add" data-i="copy" id="cocopy" type="button">Copy</button></div></form></div></div></section></main>
+<footer><div aria-hidden="true" class="wm"></div><div class="wrap">
+<h2>Let's write something worth reading.</h2>
+<a class="say-hello" href="https://www.linkedin.com/in/uyen-ngo-thi-thu/" rel="noopener" target="_blank"><span data-i="hello">Say hello</span><svg fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 17L17 7M7 7h10v10"></path></svg></a>
+<div class="footer-contact"><span>HCMC / Da Nang</span><a href="mailto:ngothuuyen073@gmail.com">ngothuuyen073@gmail.com</a><a href="tel:+84898241378">+84 898 241 378</a></div>
+<p class="copyright">© Writing Portfolio - By <span data-i="name">Uyen Ngo</span></p></div></footer>
+<dialog aria-label="Enlarged screenshot" class="lightbox" id="lightbox"><img loading="lazy" decoding="async" alt=""/></dialog>
+<style id="type">
+body{font-size:16px}.lede,.stats span,.pos ul a,.tbc,.back,.jump a,.footer-contact,.sublede,.subnote{font-size:14.5px}.lede{font-size:16px}
+.kicker,.label,.card .tag,.chips i,.app-tag{font-size:12.5px}.copyright{font-size:12.5px}
+.card h3,.pv-cap b,.yt figcaption b,.conf b{font:700 19px/1.25 var(--display);letter-spacing:-.015em}
+.card h3 .client-sub{font-size:14px}
+.card p,.pv-role,.conf p,.coming-soon strong,ul.link-list li a,.yt figcaption,.list-card p.intro{font-size:14.5px;line-height:1.6}
+.card .go,.pv-cap em,.yt figcaption a{font-size:14px}.coming-soon p{font-size:14px}
+</style>
+<style id="shop">
+.bar{display:block}.bar-main,.bar-contact{display:flex;flex-wrap:wrap}.bar-contact{border-top:1px solid var(--line)}.bar-contact .cell{flex:1 1 auto;flex-direction:row;align-items:center;padding:9px 22px;font-size:14px;border-bottom:0}
+.cell small.it,.it{font-style:italic}.cell small.it{color:var(--mute)}.nm{display:flex;align-items:center}
+.cartn{display:inline-grid;place-items:center;min-width:19px;height:19px;border-radius:10px;background:#0045a4;color:#fff;font-size:11px;margin-left:8px}
+@media(min-width:1520px){.bar{display:flex}.bar-main,.bar-contact{display:contents}.bar-contact{border:0}.bar-contact .cell{flex:0 1 auto;flex-direction:column;align-items:stretch;padding:16px 22px;font-size:14.5px}}
+@media(max-width:1519px){.sub{scroll-margin-top:136px}}
+.cartbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--fg);border-bottom:1px solid var(--line);padding:16px 0;margin:0 0 40px;font-size:15px}
+.btn-go{display:inline-flex;align-items:center;gap:10px;background:#0045a4;color:#fff;padding:13px 26px;font-weight:600;font-size:14.5px;transition:background .2s}.btn-go:hover{background:#003178}
+.shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:40px 28px}.prod{display:flex;flex-direction:column;gap:12px;min-width:0}
+.prod h3{font:700 19px/1.25 var(--display);letter-spacing:-.015em;margin:0}.price{font:700 19px var(--display);color:var(--blue);margin:0;text-align:left}
+.pimg{position:relative;aspect-ratio:1/1;background:rgba(0,69,164,.1);border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}.pimg i{display:block}.pimg img{width:100%;height:100%;object-fit:cover;display:block}
+.pimg::after{content:attr(data-b);position:absolute;left:10px;top:10px;font:italic 500 12px var(--sans);color:var(--blue);background:var(--bg);padding:2px 9px}
+.a-desk i{width:48%;height:64%;background:#fff var(--rose) center 55%/62% no-repeat;border:7px solid #0045a4;box-shadow:0 18px 30px rgba(0,69,164,.22)}
+.a-stk i{position:absolute;width:38%;aspect-ratio:1/1;background:#fff var(--rose) center/70% no-repeat;border:4px solid #fff;border-radius:50%;box-shadow:0 6px 14px rgba(0,69,164,.28)}
+.a-stk i:nth-child(1){left:14%;top:18%;transform:rotate(-12deg)}.a-stk i:nth-child(2){right:14%;top:30%;border-radius:12px;transform:rotate(9deg)}.a-stk i:nth-child(3){left:31%;bottom:12%;border-radius:30%;transform:rotate(4deg)}
+.a-max i{width:60%;aspect-ratio:3/4;background:#fff;border:2px solid #0045a4;display:grid;place-items:center}.a-max i::after{content:"“";font:800 120px/.8 var(--display);color:#0045a4;margin-top:34px}
+.a-env i{position:relative;width:64%;height:44%;background:#fff;border:2px solid #0045a4}.a-env i::before{content:"";position:absolute;inset:-2px -2px auto;height:62%;background:linear-gradient(to bottom right,transparent 48%,#0045a4 48% 52%,transparent 52%) left/50% 100% no-repeat,linear-gradient(to bottom left,transparent 48%,#0045a4 48% 52%,transparent 52%) right/50% 100% no-repeat}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--fg);align-self:flex-start}.qty button{width:34px;height:34px;font-size:18px}.qty button:hover{color:var(--blue)}.qty output{min-width:34px;text-align:center;font-weight:600;font-size:15px}
+.pbtn{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}.add{border:1px solid var(--fg);padding:9px 18px;font-size:14px;transition:background .2s,color .2s}.add:hover{background:#0045a4;border-color:#0045a4;color:#fff}
+.buy{font-size:14px;color:var(--blue);border-bottom:1px solid var(--blue)}
+.co-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:start}@media(max-width:860px){.co-grid{grid-template-columns:1fr;gap:36px}}
+.cl{display:grid;grid-template-columns:1fr auto auto auto;gap:8px 18px;align-items:center;padding:16px 0;border-top:1px solid var(--line);font-size:15px}.cl.tot{border-top-color:var(--fg);font-size:17px}
+.rm{font-size:13px;color:var(--mute);text-decoration:underline}.empty{color:var(--mute);text-align:left}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:16px;font-size:13px;color:var(--mute)}
+.fld input,.fld textarea{font:inherit;font-size:15px;color:var(--fg);background:transparent;border:1px solid var(--line);padding:11px 12px;border-radius:0;width:100%}.fld input:focus,.fld textarea:focus{outline:2px solid var(--blue);outline-offset:0}
+.msg{margin:14px 0 0;font-size:14px;color:var(--blue);text-align:left}#cobox{margin-top:22px}#cotxt{width:100%;font:13px/1.5 var(--sans);color:var(--fg);background:transparent;border:1px solid var(--line);padding:12px;margin:8px 0 12px}
+@media(max-width:560px){.cl{grid-template-columns:1fr auto}}
+</style>
+<style id="story2">
+.tell{margin:14px 0 8px 36px;max-width:440px}.tell p{margin:0 0 12px;font-size:15.5px;line-height:1.7;text-align:left;color:var(--mute)}
+.tell mark{background:none;color:var(--fg);font-weight:700;position:relative}
+.tell .dir{background:linear-gradient(var(--blue),var(--blue)) 0 100%/0 3px no-repeat;transition:background-size 1s .5s,color .4s .9s}.tell.in .dir{background-size:100% 3px;color:var(--blue)}
+.tell .fig{white-space:nowrap;transition:color .4s 1.2s}.tell .fig::after{content:"";position:absolute;left:0;bottom:-.32em;height:6px;width:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='6' viewBox='0 0 16 6'%3E%3Cpath d='M0 3Q4 0 8 3T16 3' fill='none' stroke='%230045a4' stroke-width='1.6'/%3E%3C/svg%3E") repeat-x;transition:width 1.2s 1s}.tell.in .fig::after{width:100%}.tell.in .fig{color:var(--blue)}
+.rep{display:inline-block}.tell.in .rep{animation:echo 2.6s 1s ease-in-out infinite}@keyframes echo{0%,100%{text-shadow:none}50%{text-shadow:.07em 0 rgba(0,69,164,.35),.14em 0 rgba(0,69,164,.18)}}
+.kara span{opacity:.22;transition:opacity .45s}.tell.in .kara span{opacity:1;transition-delay:calc(1.2s + var(--i)*80ms)}
+.after{opacity:.14;transition:opacity 1.4s 2.7s}.st4.in .after{opacity:1}
+.today{background:linear-gradient(#0045a4,#0045a4) 0 0/0 100% no-repeat;color:inherit;padding:0 .18em;margin:0 .05em;font-weight:800;transition:background-size .9s 3.9s,color .4s 4.2s}
+.st4.in .today{background-size:100% 100%;color:#fff;animation:glow 2.2s 5s ease-in-out infinite}@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(31,107,255,0)}50%{box-shadow:0 0 22px 4px rgba(31,107,255,.55)}}
+.st4.in~.end{transition-delay:5s}
+.cta{padding:30px 0 120px}.cta1{font:700 clamp(26px,3.4vw,44px)/1.15 var(--display);letter-spacing:-.03em;margin:0 0 8px;text-align:left}.cta2{font:500 clamp(18px,2vw,24px)/1.5 var(--display);margin:22px 0 40px;text-align:left;max-width:760px}
+.cta1,.cta2{opacity:0;transform:translateY(22px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.1,1)}.cta.in .cta1,.cta.in .cta2{opacity:1;transform:none}.cta.in .cta1:nth-of-type(2){transition-delay:.4s}.cta.in .cta2{transition-delay:.9s}
+.cta-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--fg);border-left:1px solid var(--line)}
+.ct{display:flex;flex-direction:column;gap:6px;min-height:112px;justify-content:space-between;padding:20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font:600 15.5px/1.35 var(--sans);transition:background .25s,color .25s}.ct small{font-weight:400;font-size:13.5px;color:var(--mute)}.ct i{font-style:normal;align-self:flex-end}
+.ct:hover{background:#0045a4;color:#fff}.ct:hover small{color:#cfe4ff}
+@media(max-width:900px){.cta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.cta-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.after,.kara span,.cta1,.cta2{opacity:1!important;transform:none!important}.today{background-size:100% 100%;color:#fff}.tell .dir{background-size:100% 3px}.tell .fig::after{width:100%}}
+</style>
+<style id="soon">
+.soonx{font-style:italic}.soonx .dots,.sublede .dots{margin-left:.16em;gap:.2em;vertical-align:baseline}.soonx .dots i,.sublede .dots i{width:.22em;height:.22em;min-width:3px;min-height:3px}
+.cell small.it{display:flex;align-items:baseline;font-style:italic;color:var(--mute)}
+.coming-soon .soonx{font-size:15.5px;font-weight:500;color:var(--fg)}
+.yt figcaption .soonx{font-size:14.5px}
+#stories .soon{font-size:17px;color:var(--mute)}
+.pimg::after{content:none}.badge{position:absolute;left:10px;top:10px;z-index:1;font:italic 500 12px var(--sans);color:var(--blue);background:var(--bg);padding:3px 10px}
+.badge .dots{margin-left:2px;gap:2px}.badge .dots i{width:3px;height:3px}
+</style>
+<script>
+(function(){
+var VI={name:'Uyên Ngô',others:'Khác',toc:'Mục lục',blog:'Blog cá nhân',acct:'Tài khoản cá nhân',soon:'Sẽ cập nhật sớm thuii',positions:'Vị trí',numbers:'Những cột mốc và con số',s1:'Thương hiệu Giáo dục/Edtech',s2:'Thương hiệu Khách sạn & F&B',s3:'Thời trang & Trang sức',tbc:'Còn tiếp',edu:'Học vấn',uni:'Đại học Kinh tế – Đại học Đà Nẵng',major:'Truyền thông Marketing',back:'← Mục lục',next:'Tiếp theo',cs:'Sản phẩm mẫu sắp được cập nhật',hello:'Nói xin chào',lede:'Hơn 5 năm làm content marketing đa dạng: viết cho website, mạng xã hội, quảng cáo, PR và B2B cho các thương hiệu giáo dục và edtech.'};
+Object.assign(VI,{lede:'Chuyên viên content marketing với hơn 5 năm kinh nghiệm lập kế hoạch và triển khai các chiến dịch marketing tích hợp, viết và quản lý nội dung trên mọi nền tảng marketing. Thành thạo quản lý lead, sáng tạo nội dung chiến lược và sáng tạo, cùng phân tích hiệu quả nội dung.',vfb:'Xem trên Facebook ↗',fp:'Bài đăng Facebook',more:'Còn tiếp',e1:'Trao đổi với các đại diện trường quốc tế',e2:'Kiểm chứng từ phụ huynh',e3:'Cơ sở vật chất',ad1:'Bài quảng cáo trên Facebook',ad2:'Reel quảng cáo trên Facebook',role:'(Viết content quảng cáo, hỗ trợ lên brief, phối hợp design creative assets, đo lường và tối ưu)',rpt:'Báo cáo hàng tuần – hàng tháng – hàng quý',conf:'Bảo mật. Minh chứng về năng lực sẽ được cung cấp trong quá trình phỏng vấn.',wk:'Hàng tuần',mo:'Hàng tháng',qt:'Hàng quý',vsub:'(Ý tưởng cover, kịch bản, hỗ trợ quay dựng, phụ đề, caption, …)',yt1:'Video testimonial',yt2:'Video infographic',yt3:'Video campus tour',yt3s:'Link sẽ sớm được cập nhật',ytw:'Xem trên YouTube ↗',mock:'Dự án mô phỏng: case study tăng trưởng B2B SaaS đã ẩn danh, gồm chọn creator, đánh giá paid media và nhịp báo cáo. Tên thương hiệu và số liệu đã được thay đổi, chỉ mang tính minh họa.',bkb:'← Long-form Content · B2B',lp:'Landing page · dự án mô phỏng'});
+Object.assign(VI,{cue:'Cuộn xuống để đọc câu chuyện của mình',st1:'Xin chàooo',s2p:'Mình là ',s2b:', mình thích màu xanh dươngg.',st3:'Mình học Truyền thông Marketing. Suốt 5 năm qua, mình đã làm việc thông thạo Tiếng Việt và Tiếng Anh, hiện tại mình đang học thêm Tiếng Trung.',st4:'Công việc của một Marketing Specialist (Content-based) đã cho mình những trải nghiệm hoàn toàn tuyệt vời, tuy nhiên mình ước và mình phấn đấu để có thêm thật nhiều trải nghiệm và cơ hội hơn đã từng…',st5:'Và đây là câu chuyện nghề của mình…'});
+Object.assign(VI,{lib:'Thư viện tài liệu',soon2:'Sẽ cập nhật sớm thuii',libd:'(Một số tài liệu Marketing/Chia sẻ kinh nghiệm do mình tự biên soạn… sẽ cập nhật sớm thuii)',merch:'Merchandise',mcn:'(Sẽ cập nhật sớm thuii)',p1:'Tranh để bàn văn phòng',p2:'Sticker văn phòng',p3:'“Châm ngôn” văn phòng',p4:'“Phong bì” văn phòng',add:'Thêm vào giỏ',buy:'Mua ngay →',items:'sản phẩm',co:'Thanh toán →',mhow:'Chọn món bạn thích, chỉnh số lượng rồi sang trang thanh toán khi sẵn sàng.',coh:'Thanh toán',backm:'← Merchandise',conote:'Chưa thanh toán online: bạn gửi yêu cầu đặt hàng, mình sẽ phản hồi để xác nhận giá và cách thanh toán.',empty:'Giỏ hàng đang trống.',gomerch:'← Xem sản phẩm',total:'Tổng',fname:'Họ và tên',fphone:'SĐT / Zalo',femail:'Email',faddr:'Địa chỉ nhận hàng',fnote:'Ghi chú',send:'Gửi yêu cầu đặt hàng',sent:'Nếu ứng dụng email chưa mở, hãy sao chép đơn hàng này và gửi tới ngothuuyen073@gmail.com.',copy:'Sao chép',copied:'Đã sao chép ✓',added:'Đã thêm ✓',rm:'Xóa',need:'Vui lòng điền họ tên và SĐT/Zalo hoặc email.',cb:'Sẽ cập nhật sớm thuii'});
+Object.assign(VI,{positions:'Mình làm gì?',soon:'Sẽ cập nhật sớm thuii',cb:'Sẽ cập nhật sớm thuii',cs:'Sẽ cập nhật sớm thuii',yt3s:'Link sẽ cập nhật sớm thuii',st3:'Mình học Truyền thông Marketing. Suốt hơn 5 năm qua, mình đã học và làm việc thành thạo ở hai ngôn ngữ, Tiếng Việt - Tiếng Anh, và hiện tại mình đang học thêm Tiếng Trung.',st4:'Công việc của một Marketing Specialist (creative-based) đã cho mình những trải nghiệm hoàn toàn tuyệt vời, và…',st4b:'sẽ còn tuyệt vời hơn nữa nếu ',today:'HÔM NAY',st4c:' mình đồng hành cùng nhau',st5:'Đồng hành cùng mình nhé…',t1a:'Kể câu chuyện thương hiệu của bạn, ',t1b:'lặp đi lặp lại xuyên suốt',t1c:' bằng ',t1d:'NGÔN NGỮ TRỰC TIẾP',t1e:' và ',t1f:'NGÔN NGỮ HÌNH TƯỢNG',t2:'Mình tạo ra những sản phẩm sáng tạo mà bản thân có thể kể lại vanh vách, rằng mình đã làm gì, mình làm nó như thế nào và nó có ý nghĩa như thế nào.',c1:'Ai cũng cần một câu chuyện.',c2:'Thương hiệu nào cũng cần một câu chuyện.',c3:'Hãy kể câu chuyện của bạn, lặp đi lặp lại một cách xuyên suốt, hãy trò chuyện cùng mình nhé',m1:'Gửi tin nhắn qua LinkedIn',m2:'Gửi tin nhắn qua Zalo',m3:'Gửi tin nhắn qua Email',m4:'Gửi tin nhắn qua WhatsApp'});
+Object.assign(VI,{soonx:'Sẽ cập nhật sớm thuii',libd1:'(Một số tài liệu Marketing/Chia sẻ kinh nghiệm do mình tự biên soạn',libd2:' sẽ cập nhật sớm thuii'});
+var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function lang(l){$('[data-i]').forEach(function(e){if(e.dataset.en==null)e.dataset.en=e.textContent;e.textContent=l==='vi'&&VI[e.dataset.i]?VI[e.dataset.i]:e.dataset.en});
+ document.documentElement.lang=l;document.title=l==='vi'?'Uyên Ngô – Người kể chuyện':'Uyen Ngo – A storyteller';slogan(l);$('.kicker,.marquee span').forEach(function(e){if(e.dataset.k==null)e.dataset.k=e.textContent;e.textContent=l==='vi'?e.dataset.k.replace('My career narratives','Câu chuyện nghề của mình').replace('A storyteller','Người kể chuyện'):e.dataset.k});$('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});try{localStorage.setItem('lang',l)}catch(x){}}
+$('[data-lang]').forEach(function(b){b.onclick=function(){lang(b.dataset.lang)}});
+var saved='en';try{saved=localStorage.getItem('lang')||'en'}catch(x){}lang(saved==='vi'?'vi':'en');
+function slogan(l){var h=document.querySelector('.slogan'),W=l==='vi'?[['Người',''],['kể\u00a0chuyện','b']]:[['A',''],['storyteller','b']];h.setAttribute('aria-label',W[0][0]+' '+W[1][0].replace('\u00a0',' '));h.innerHTML=W.map(function(p,n){return '<span class="w '+p[1]+'" aria-hidden="true">'+p[0].split('').map(function(c,i){return '<span style="--i:'+(i+n*2)+'">'+c+'</span>'}).join('')+'</span>'}).join('')}
+var btn=document.getElementById('tocBtn'),panel=document.getElementById('tocPanel');
+function toc(o){panel.hidden=!o;btn.setAttribute('aria-expanded',o)}
+btn.onclick=function(e){e.stopPropagation();toc(panel.hidden)};
+document.addEventListener('click',function(e){if(!panel.contains(e.target))toc(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')toc(false)});
+var pend=null,pages=$('.page');
+function show(){var h=location.hash.slice(1);if(!pages.some(function(p){return p.id==='p-'+h}))h='home';
+ pages.forEach(function(p){p.hidden=p.id!=='p-'+h});toc(false);
+ var el=pend&&document.getElementById('s-'+pend);pend=null;
+ if(el)el.scrollIntoView({behavior:'smooth',block:'start'});else window.scrollTo(0,0)}
+document.addEventListener('click',function(e){var a=e.target.closest('[data-sub]');if(!a)return;pend=a.dataset.sub;
+ if(location.hash===new URL(a.href).hash){e.preventDefault();show()}});
+window.addEventListener('hashchange',show);show();
+$('[data-yt]').forEach(function(b){b.onclick=function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f)}});
+(function(){var g=document.querySelector('.rose-i .petals');if(g){var NS='http://www.w3.org/2000/svg';[[5,12.5,12,10.5,0,0,'p1',.5],[5,8,9.5,8.5,36,.35,'p2',.38],[4,4.5,6.5,6,20,.7,'p3',.3]].forEach(function(L){for(var k=0;k<L[0];k++){var a=(L[4]+k*360/L[0]-90)*Math.PI/180,u=document.createElementNS(NS,'ellipse');u.setAttribute('rx',L[2]);u.setAttribute('ry',L[3]);u.setAttribute('class','rp '+L[6]);u.setAttribute('style','--x:'+(Math.cos(a)*L[1]).toFixed(1)+'px;--y:'+(Math.sin(a)*L[1]).toFixed(1)+'px;--k:'+L[7]+';--d:'+L[5]+'s');g.appendChild(u)}});var sw=document.createElementNS(NS,'path');sw.setAttribute('d','M-1 1C-3.5 -2 1 -4.5 3 -2C5 1 1 5 -3 3');sw.setAttribute('class','sw');g.appendChild(sw)}})();
+var sts=$('.st,.fx');function lit(e){e.classList.add('in')}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){lit(e.target);io.unobserve(e.target)}})},{threshold:.4});sts.forEach(function(e){io.observe(e)})}else sts.forEach(lit);
+$('[data-scroll]').forEach(function(b){b.onclick=function(){var t=document.getElementById(b.dataset.scroll);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}});
+
+var ART={p1:'assets/img-64.webp',p5:'assets/img-65.webp',p6:'assets/img-66.webp'};
+var PR=[['p1',129000,'img'],['p5',129000,'img'],['p6',129000,'img'],['p2',29000,'stk'],['p3',49000,'max'],['p4',19000,'env']];
+Object.assign(VI,{p1:'Tranh để bàn văn phòng · 01',p5:'Tranh để bàn văn phòng · 02',p6:'Tranh để bàn văn phòng · 03'});
+var EN={p1:'Office desk art · 01',p5:'Office desk art · 02',p6:'Office desk art · 03',p2:'Office stickers',p3:'Office “maxims”',p4:'Office “envelopes”',add:'Add to cart',buy:'Buy now →',empty:'Your cart is empty.',gomerch:'← Browse items',total:'Total',copied:'Copied ✓',added:'Added ✓',rm:'Remove',need:'Please fill in your name and a phone/Zalo or email.',cb:'Coming soon, promise!',copy:'Copy'};
+var CUR=document.documentElement.lang==='vi'?'vi':'en',cart={},qv={};
+try{cart=JSON.parse(localStorage.getItem('cart')||'{}')||{}}catch(x){}
+function tr(k){return CUR==='vi'&&VI[k]?VI[k]:EN[k]}
+function fmt(n){return n.toLocaleString('vi-VN')+'₫'}
+function save(){try{localStorage.setItem('cart',JSON.stringify(cart))}catch(x){}}
+function cnt(){return PR.reduce(function(a,p){return a+(cart[p[0]]||0)},0)}
+function sum(){return PR.reduce(function(a,p){return a+(cart[p[0]]||0)*p[1]},0)}
+function badge(){var n=cnt();$('.cartn').forEach(function(e){e.hidden=!n;e.textContent=n});var a=document.getElementById('cn');if(a){a.textContent=n;document.getElementById('ct').textContent=fmt(sum())}}
+function shop(){var h='';PR.forEach(function(p){var q=qv[p[0]]||1;h+='<article class="prod">'+(p[2]==='img'?'<div class="pimg" ><span class="badge">'+tr('cb')+'<span class="dots"><i></i><i></i><i></i></span></span><img loading="lazy" decoding="async" alt="'+tr(p[0])+'" src="'+ART[p[0]]+'"></div>':'<div class="pimg a-'+p[2]+'" ><span class="badge">'+tr('cb')+'<span class="dots"><i></i><i></i><i></i></span></span><i></i>'+(p[2]==='stk'?'<i></i><i></i>':'')+'</div>')+'<h3>'+tr(p[0])+'</h3><p class="price">'+fmt(p[1])+'</p><div class="qty" data-id="'+p[0]+'"><button type="button" data-q="-1" aria-label="−">−</button><output>'+q+'</output><button type="button" data-q="1" aria-label="+">+</button></div><div class="pbtn"><button type="button" class="add" data-add="'+p[0]+'">'+tr('add')+'</button><a class="buy" href="#checkout" data-add="'+p[0]+'">'+tr('buy')+'</a></div></article>'});document.getElementById('shop').innerHTML=h}
+function checkout(){var h='',ks=PR.filter(function(p){return cart[p[0]]});
+ if(!ks.length)h='<p class="empty">'+tr('empty')+' <a class="buy" href="#merchandise">'+tr('gomerch')+'</a></p>';
+ else{ks.forEach(function(p){h+='<div class="cl"><b>'+tr(p[0])+'</b><span class="qty" data-id="'+p[0]+'" data-cart="1"><button type="button" data-q="-1" aria-label="−">−</button><output>'+cart[p[0]]+'</output><button type="button" data-q="1" aria-label="+">+</button></span><span>'+fmt(p[1]*cart[p[0]])+'</span><button type="button" class="rm" data-rm="'+p[0]+'">'+tr('rm')+'</button></div>'});h+='<div class="cl tot"><b>'+tr('total')+'</b><span></span><b>'+fmt(sum())+'</b><span></span></div>'}
+ document.getElementById('colines').innerHTML=h}
+function fx(){$('.kara').forEach(function(e){var t=e.textContent.trim();if(t)e.innerHTML=t.split(/\s+/).map(function(w,i){return '<span style="--i:'+i+'">'+w+' </span>'}).join('')})}
+function render(){shop();checkout();badge();fx()}
+document.addEventListener('click',function(e){var t=e.target.closest('button,a');if(!t)return;var box=t.closest('.qty'),id;
+ if(t.dataset.q&&box){id=box.dataset.id;if(box.dataset.cart){cart[id]=Math.max(0,(cart[id]||0)+ +t.dataset.q);if(!cart[id])delete cart[id];save();render()}else{qv[id]=Math.max(1,Math.min(99,(qv[id]||1)+ +t.dataset.q));box.querySelector('output').textContent=qv[id]}return}
+ if(t.dataset.add){id=t.dataset.add;cart[id]=(cart[id]||0)+(qv[id]||1);save();badge();checkout();if(t.tagName==='BUTTON'){t.textContent=tr('added');setTimeout(function(){t.textContent=tr('add')},1200)}return}
+ if(t.dataset.rm){delete cart[t.dataset.rm];save();render()}});
+var cf=document.getElementById('coform');
+cf.addEventListener('submit',function(e){e.preventDefault();var v=function(n){return cf.elements[n].value.trim()},ks=PR.filter(function(p){return cart[p[0]]}),m=document.getElementById('comsg');
+ if(!ks.length){m.textContent=tr('empty');return}if(!v('n')||!(v('p')||v('m'))){m.textContent=tr('need');return}m.textContent='';
+ var body='Name: '+v('n')+'\nPhone/Zalo: '+v('p')+'\nEmail: '+v('m')+'\nAddress: '+v('a')+'\nNote: '+v('t')+'\n\nOrder:\n'+ks.map(function(p){return '- '+EN[p[0]]+' x'+cart[p[0]]+' = '+fmt(p[1]*cart[p[0]])}).join('\n')+'\nTotal: '+fmt(sum());
+ document.getElementById('cotxt').value=body;document.getElementById('cobox').hidden=false;
+ location.href='mailto:ngothuuyen073@gmail.com?subject='+encodeURIComponent('Merchandise order request')+'&body='+encodeURIComponent(body)});
+document.getElementById('cocopy').onclick=function(){var b=this,t=document.getElementById('cotxt');t.select();try{navigator.clipboard.writeText(t.value)}catch(x){try{document.execCommand('copy')}catch(y){}}b.textContent=tr('copied');setTimeout(function(){b.textContent=tr('copy')},1400)};
+var _l=lang;lang=function(l){_l(l);CUR=l==='vi'?'vi':'en';render()};render();
+function syncDots(a){if(a.animationName==='blink'||a.animationName==='aa')a.startTime=0}
+document.addEventListener('animationstart',function(e){if(e.target.getAnimations)e.target.getAnimations().forEach(syncDots)},true);
+if(document.getAnimations)document.getAnimations().forEach(syncDots);
+var dlg=document.getElementById('lightbox');
+if(dlg&&dlg.showModal){var big=dlg.querySelector('img');$('.ad-shot button, .thumb button, .deck-slide button, .gal button').forEach(function(b){b.addEventListener('click',function(){var im=b.querySelector('img');big.src=im.currentSrc||im.src;big.alt=im.alt;dlg.classList.toggle('cfd',!!b.closest('.deck'));dlg.showModal()})});dlg.addEventListener('click',function(){dlg.close()})}
+$('.deck').forEach(function(deck){var tr=deck.querySelector('.deck-track'),sl=$('.deck-slide',deck),cn=deck.querySelector('.deck-count b'),pv=deck.querySelector('[data-dir="-1"]'),nx=deck.querySelector('[data-dir="1"]'),ix=0,x0=null;
+ var vw=deck.querySelector('.deck-view');
+ function fit(){var h=sl[ix].offsetHeight;vw.style.height=h?h+'px':''}
+ function go(n){ix=Math.max(0,Math.min(sl.length-1,n));tr.style.transform='translateX(-'+ix*100+'%)';cn.textContent=ix+1;pv.disabled=ix===0;nx.disabled=ix===sl.length-1;sl.forEach(function(e,k){e.inert=k!==ix});fit()}
+ pv.onclick=function(){go(ix-1)};nx.onclick=function(){go(ix+1)};
+ deck.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(ix-1);if(e.key==='ArrowRight')go(ix+1)});
+ deck.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+ deck.addEventListener('touchend',function(e){if(x0==null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40)go(ix+(d<0?1:-1))});
+ if(window.ResizeObserver)new ResizeObserver(fit).observe(deck);
+ window.addEventListener('resize',fit);$('img',deck).forEach(function(m){m.addEventListener('load',fit)});
+ go(0)});
+})();
+</script></body></html>
